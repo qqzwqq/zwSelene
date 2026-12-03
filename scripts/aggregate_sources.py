@@ -122,7 +122,7 @@ def main():
 
     payload = {"cache_time": 7200, "api_site": merged}
     (OUT / "merged.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    encoded = b58encode(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+    encoded = b58encode(json.dumps(payload, ensure_ascii=False, indent=2).encode("utf-8"))
     (OUT / "merged.txt").write_text(encoded, encoding="ascii")
 
     adult_count = sum(1 for site in merged.values() if re.search(r"🔞|成人|18\+", str(site.get("name", "")) + " " + str(site.get("category", "")), re.I))
