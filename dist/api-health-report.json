@@ -1,32 +1,50 @@
 {
-  "generated_at_utc": "2026-12-03T07:44:03.176871+00:00",
-  "total": 109,
-  "reachable_json": 89,
-  "failed_or_unverified": 20,
+  "generated_at_utc": "2026-12-03T07:46:28.379994+00:00",
+  "total": 115,
+  "reachable_json": 91,
+  "failed_or_unverified": 24,
   "status_counts": {
-    "reachable_json": 89,
-    "http_error": 4,
-    "invalid_response": 5,
-    "request_error": 11
+    "reachable_json": 91,
+    "http_error": 3,
+    "invalid_response": 6,
+    "request_error": 15
   },
   "note": "仅检测 API 列表接口的 HTTP/JSON 响应；不代表搜索、详情、播放地址或实际播放一定可用。",
   "results": [
+    {
+      "name": "U酷资源",
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 176,
+      "checked_at_utc": "2026-12-03T07:46:16.604086+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "建安资源",
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 330,
+      "checked_at_utc": "2026-12-03T07:46:16.494707+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "虎牙资源",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/at/json",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 46,
+      "checked_at_utc": "2026-12-03T07:46:16.499926+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
     {
       "name": "🎬-爱奇艺-",
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1969,
-      "checked_at_utc": "2026-12-03T07:43:58.114319+00:00",
-      "message": "HTTP 正常，返回 JSON；未验证实际播放"
-    },
-    {
-      "name": "🎬1080资源库",
-      "api": "https://api.1080zyku.com/inc/api_mac10.php",
-      "status": "reachable_json",
-      "http_status": 200,
-      "response_ms": 445,
-      "checked_at_utc": "2026-12-03T07:44:01.181230+00:00",
+      "response_ms": 1865,
+      "checked_at_utc": "2026-12-03T07:46:13.294738+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -34,8 +52,8 @@
       "api": "https://360zyzz.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 314,
-      "checked_at_utc": "2026-12-03T07:43:58.123797+00:00",
+      "response_ms": 242,
+      "checked_at_utc": "2026-12-03T07:46:13.302362+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -43,8 +61,8 @@
       "api": "https://360zy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1431,
-      "checked_at_utc": "2026-12-03T07:44:00.877323+00:00",
+      "response_ms": 1138,
+      "checked_at_utc": "2026-12-03T07:46:15.400705+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -52,8 +70,8 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 206,
-      "checked_at_utc": "2026-12-03T07:44:01.463380+00:00",
+      "response_ms": 117,
+      "checked_at_utc": "2026-12-03T07:46:15.945804+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -61,17 +79,8 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 266,
-      "checked_at_utc": "2026-12-03T07:43:58.116537+00:00",
-      "message": "HTTP 正常，返回 JSON；未验证实际播放"
-    },
-    {
-      "name": "🎬OK资源",
-      "api": "https://api.okzyw.net/api.php/provide/vod",
-      "status": "reachable_json",
-      "http_status": 200,
-      "response_ms": 275,
-      "checked_at_utc": "2026-12-03T07:44:01.997933+00:00",
+      "response_ms": 154,
+      "checked_at_utc": "2026-12-03T07:46:13.296185+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -79,8 +88,8 @@
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 125,
-      "checked_at_utc": "2026-12-03T07:43:58.733919+00:00",
+      "response_ms": 114,
+      "checked_at_utc": "2026-12-03T07:46:13.657876+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -88,8 +97,8 @@
       "api": "https://api.wujinapi.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 201,
-      "checked_at_utc": "2026-12-03T07:44:01.211844+00:00",
+      "response_ms": 159,
+      "checked_at_utc": "2026-12-03T07:46:15.740167+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -97,8 +106,8 @@
       "api": "https://api.yzzy-api.com/inc/apijson.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 671,
-      "checked_at_utc": "2026-12-03T07:43:59.110601+00:00",
+      "response_ms": 636,
+      "checked_at_utc": "2026-12-03T07:46:14.099615+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -106,8 +115,8 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 129,
-      "checked_at_utc": "2026-12-03T07:43:58.741729+00:00",
+      "response_ms": 184,
+      "checked_at_utc": "2026-12-03T07:46:13.662937+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -115,8 +124,8 @@
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 217,
-      "checked_at_utc": "2026-12-03T07:44:02.001404+00:00",
+      "response_ms": 104,
+      "checked_at_utc": "2026-12-03T07:46:16.390213+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -124,8 +133,8 @@
       "api": "https://tyyszy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 160,
-      "checked_at_utc": "2026-12-03T07:44:00.875211+00:00",
+      "response_ms": 144,
+      "checked_at_utc": "2026-12-03T07:46:15.318823+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -133,8 +142,8 @@
       "api": "https://tyyszyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 179,
-      "checked_at_utc": "2026-12-03T07:44:01.485652+00:00",
+      "response_ms": 224,
+      "checked_at_utc": "2026-12-03T07:46:15.947111+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -142,8 +151,8 @@
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 2261,
-      "checked_at_utc": "2026-12-03T07:43:58.871237+00:00",
+      "response_ms": 1294,
+      "checked_at_utc": "2026-12-03T07:46:13.847309+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -151,8 +160,8 @@
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 184,
-      "checked_at_utc": "2026-12-03T07:43:59.369543+00:00",
+      "response_ms": 176,
+      "checked_at_utc": "2026-12-03T07:46:14.323984+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -160,8 +169,8 @@
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 515,
-      "checked_at_utc": "2026-12-03T07:43:58.437703+00:00",
+      "response_ms": 584,
+      "checked_at_utc": "2026-12-03T07:46:13.493366+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -169,8 +178,8 @@
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 265,
-      "checked_at_utc": "2026-12-03T07:43:59.026042+00:00",
+      "response_ms": 102,
+      "checked_at_utc": "2026-12-03T07:46:14.058030+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -178,8 +187,8 @@
       "api": "https://api.wujinapi.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 153,
-      "checked_at_utc": "2026-12-03T07:43:58.383924+00:00",
+      "response_ms": 74,
+      "checked_at_utc": "2026-12-03T07:46:13.491203+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -187,8 +196,8 @@
       "api": "https://api.wujinapi.net/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 236,
-      "checked_at_utc": "2026-12-03T07:44:01.221876+00:00",
+      "response_ms": 160,
+      "checked_at_utc": "2026-12-03T07:46:15.746118+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -196,8 +205,8 @@
       "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 255,
-      "checked_at_utc": "2026-12-03T07:44:01.510366+00:00",
+      "response_ms": 111,
+      "checked_at_utc": "2026-12-03T07:46:15.950229+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -205,8 +214,8 @@
       "api": "https://api.wsyzy.net/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 259,
-      "checked_at_utc": "2026-12-03T07:44:02.023140+00:00",
+      "response_ms": 172,
+      "checked_at_utc": "2026-12-03T07:46:16.434976+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -214,8 +223,8 @@
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 638,
-      "checked_at_utc": "2026-12-03T07:43:58.334327+00:00",
+      "response_ms": 308,
+      "checked_at_utc": "2026-12-03T07:46:13.450521+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -223,8 +232,8 @@
       "api": "https://zuidazy.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 279,
-      "checked_at_utc": "2026-12-03T07:43:59.011368+00:00",
+      "response_ms": 194,
+      "checked_at_utc": "2026-12-03T07:46:14.021122+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -232,8 +241,8 @@
       "api": "https://api.zuidapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 69,
-      "checked_at_utc": "2026-12-03T07:43:58.383607+00:00",
+      "response_ms": 99,
+      "checked_at_utc": "2026-12-03T07:46:13.460609+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -241,8 +250,8 @@
       "api": "https://jszyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 187,
-      "checked_at_utc": "2026-12-03T07:43:58.124140+00:00",
+      "response_ms": 209,
+      "checked_at_utc": "2026-12-03T07:46:13.303590+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -250,8 +259,8 @@
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 372,
-      "checked_at_utc": "2026-12-03T07:43:59.452647+00:00",
+      "response_ms": 438,
+      "checked_at_utc": "2026-12-03T07:46:14.378801+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -259,8 +268,8 @@
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 172,
-      "checked_at_utc": "2026-12-03T07:44:01.235181+00:00",
+      "response_ms": 189,
+      "checked_at_utc": "2026-12-03T07:46:15.760992+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -268,8 +277,8 @@
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 809,
-      "checked_at_utc": "2026-12-03T07:43:58.123157+00:00",
+      "response_ms": 719,
+      "checked_at_utc": "2026-12-03T07:46:13.301887+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -277,8 +286,8 @@
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 416,
-      "checked_at_utc": "2026-12-03T07:43:58.122520+00:00",
+      "response_ms": 194,
+      "checked_at_utc": "2026-12-03T07:46:13.297107+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -286,8 +295,8 @@
       "api": "https://api.apibdzy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 178,
-      "checked_at_utc": "2026-12-03T07:43:58.932656+00:00",
+      "response_ms": 177,
+      "checked_at_utc": "2026-12-03T07:46:13.922323+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -295,8 +304,8 @@
       "api": "https://api.1080zyku.com/inc/apijson.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 628,
-      "checked_at_utc": "2026-12-03T07:44:01.307224+00:00",
+      "response_ms": 379,
+      "checked_at_utc": "2026-12-03T07:46:15.835226+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -304,8 +313,8 @@
       "api": "https://suoniapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 78,
-      "checked_at_utc": "2026-12-03T07:43:59.291366+00:00",
+      "response_ms": 108,
+      "checked_at_utc": "2026-12-03T07:46:14.215559+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -313,8 +322,8 @@
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 151,
-      "checked_at_utc": "2026-12-03T07:43:58.754704+00:00",
+      "response_ms": 96,
+      "checked_at_utc": "2026-12-03T07:46:13.758478+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -322,8 +331,8 @@
       "api": "https://lovedan.net/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1139,
-      "checked_at_utc": "2026-12-03T07:43:58.952824+00:00",
+      "response_ms": 834,
+      "checked_at_utc": "2026-12-03T07:46:13.956483+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -331,8 +340,8 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 896,
-      "checked_at_utc": "2026-12-03T07:43:58.115470+00:00",
+      "response_ms": 1179,
+      "checked_at_utc": "2026-12-03T07:46:13.295555+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -340,8 +349,8 @@
       "api": "https://www.huyaapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 206,
-      "checked_at_utc": "2026-12-03T07:43:59.246290+00:00",
+      "response_ms": 542,
+      "checked_at_utc": "2026-12-03T07:46:14.160622+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -349,8 +358,8 @@
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 473,
-      "checked_at_utc": "2026-12-03T07:43:58.906296+00:00",
+      "response_ms": 101,
+      "checked_at_utc": "2026-12-03T07:46:13.854908+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -358,8 +367,8 @@
       "api": "https://subocaiji.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 497,
-      "checked_at_utc": "2026-12-03T07:43:58.536897+00:00",
+      "response_ms": 413,
+      "checked_at_utc": "2026-12-03T07:46:13.544156+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -367,8 +376,8 @@
       "api": "https://subocj.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 993,
-      "checked_at_utc": "2026-12-03T07:44:01.512162+00:00",
+      "response_ms": 797,
+      "checked_at_utc": "2026-12-03T07:46:15.974627+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -376,8 +385,8 @@
       "api": "https://cj.lziapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1776,
-      "checked_at_utc": "2026-12-03T07:43:58.972450+00:00",
+      "response_ms": 935,
+      "checked_at_utc": "2026-12-03T07:46:13.957354+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -385,8 +394,8 @@
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1726,
-      "checked_at_utc": "2026-12-03T07:43:58.123524+00:00",
+      "response_ms": 1543,
+      "checked_at_utc": "2026-12-03T07:46:13.302133+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -394,8 +403,8 @@
       "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 136,
-      "checked_at_utc": "2026-12-03T07:43:58.538778+00:00",
+      "response_ms": 103,
+      "checked_at_utc": "2026-12-03T07:46:13.559352+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -403,8 +412,8 @@
       "api": "https://jinyingzy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 257,
-      "checked_at_utc": "2026-12-03T07:44:00.905842+00:00",
+      "response_ms": 162,
+      "checked_at_utc": "2026-12-03T07:46:15.425877+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -412,8 +421,8 @@
       "api": "https://jyzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 101,
-      "checked_at_utc": "2026-12-03T07:44:01.384557+00:00",
+      "response_ms": 48,
+      "checked_at_utc": "2026-12-03T07:46:15.898957+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -421,8 +430,8 @@
       "api": "https://jyzyapi.com/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 105,
-      "checked_at_utc": "2026-12-03T07:44:01.406986+00:00",
+      "response_ms": 39,
+      "checked_at_utc": "2026-12-03T07:46:15.906687+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -430,8 +439,8 @@
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 191,
-      "checked_at_utc": "2026-12-03T07:43:59.379824+00:00",
+      "response_ms": 179,
+      "checked_at_utc": "2026-12-03T07:46:14.354783+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -439,8 +448,8 @@
       "api": "https://sdzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 214,
-      "checked_at_utc": "2026-12-03T07:44:01.412995+00:00",
+      "response_ms": 167,
+      "checked_at_utc": "2026-12-03T07:46:15.912937+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -448,8 +457,8 @@
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1897,
-      "checked_at_utc": "2026-12-03T07:43:58.124962+00:00",
+      "response_ms": 1051,
+      "checked_at_utc": "2026-12-03T07:46:13.304042+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -457,8 +466,8 @@
       "api": "https://cj.ffzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1718,
-      "checked_at_utc": "2026-12-03T07:44:01.457977+00:00",
+      "response_ms": 641,
+      "checked_at_utc": "2026-12-03T07:46:15.942884+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -466,8 +475,8 @@
       "api": "https://ffzy5.tv/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 219,
-      "checked_at_utc": "2026-12-03T07:44:01.626743+00:00",
+      "response_ms": 126,
+      "checked_at_utc": "2026-12-03T07:46:16.031145+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -475,8 +484,8 @@
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 387,
-      "checked_at_utc": "2026-12-03T07:43:58.858821+00:00",
+      "response_ms": 150,
+      "checked_at_utc": "2026-12-03T07:46:13.772394+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -484,8 +493,8 @@
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 630,
-      "checked_at_utc": "2026-12-03T07:43:58.124573+00:00",
+      "response_ms": 189,
+      "checked_at_utc": "2026-12-03T07:46:13.303891+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -493,8 +502,8 @@
       "api": "https://cj.yayazy.net/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 175,
-      "checked_at_utc": "2026-12-03T07:43:59.290683+00:00",
+      "response_ms": 187,
+      "checked_at_utc": "2026-12-03T07:46:14.191167+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -502,8 +511,8 @@
       "api": "https://hsckzy888.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 157,
-      "checked_at_utc": "2026-12-03T07:44:01.627251+00:00",
+      "response_ms": 156,
+      "checked_at_utc": "2026-12-03T07:46:16.040664+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -511,8 +520,8 @@
       "api": "https://yhzy.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 591,
-      "checked_at_utc": "2026-12-03T07:44:01.664778+00:00",
+      "response_ms": 584,
+      "checked_at_utc": "2026-12-03T07:46:16.061210+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -520,8 +529,8 @@
       "api": "https://ckzy.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 138,
-      "checked_at_utc": "2026-12-03T07:44:00.227830+00:00",
+      "response_ms": 113,
+      "checked_at_utc": "2026-12-03T07:46:15.108972+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -529,8 +538,8 @@
       "api": "https://apidanaizi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 475,
-      "checked_at_utc": "2026-12-03T07:43:59.772547+00:00",
+      "response_ms": 583,
+      "checked_at_utc": "2026-12-03T07:46:14.735607+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -538,8 +547,8 @@
       "api": "https://aosikazy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 363,
-      "checked_at_utc": "2026-12-03T07:44:00.748369+00:00",
+      "response_ms": 230,
+      "checked_at_utc": "2026-12-03T07:46:15.313427+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -547,8 +556,8 @@
       "api": "https://www.msnii.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 388,
-      "checked_at_utc": "2026-12-03T07:44:00.296098+00:00",
+      "response_ms": 241,
+      "checked_at_utc": "2026-12-03T07:46:15.159696+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -556,8 +565,8 @@
       "api": "https://apilsbzy1.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 266,
-      "checked_at_utc": "2026-12-03T07:43:59.617364+00:00",
+      "response_ms": 166,
+      "checked_at_utc": "2026-12-03T07:46:14.592087+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -565,8 +574,8 @@
       "api": "https://www.pgxdy.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 315,
-      "checked_at_utc": "2026-12-03T07:44:00.366183+00:00",
+      "response_ms": 210,
+      "checked_at_utc": "2026-12-03T07:46:15.215842+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -574,8 +583,8 @@
       "api": "https://155api.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 64,
-      "checked_at_utc": "2026-12-03T07:43:59.553997+00:00",
+      "response_ms": 88,
+      "checked_at_utc": "2026-12-03T07:46:14.499751+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -583,8 +592,8 @@
       "api": "https://jkunzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 137,
-      "checked_at_utc": "2026-12-03T07:43:59.782053+00:00",
+      "response_ms": 139,
+      "checked_at_utc": "2026-12-03T07:46:14.737430+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -592,8 +601,8 @@
       "api": "https://api.souavzy.vip/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 427,
-      "checked_at_utc": "2026-12-03T07:44:01.035820+00:00",
+      "response_ms": 170,
+      "checked_at_utc": "2026-12-03T07:46:15.568101+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -601,8 +610,8 @@
       "api": "https://lbapi9.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1397,
-      "checked_at_utc": "2026-12-03T07:43:59.824820+00:00",
+      "response_ms": 519,
+      "checked_at_utc": "2026-12-03T07:46:14.757793+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -610,8 +619,8 @@
       "api": "https://dadiapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1090,
-      "checked_at_utc": "2026-12-03T07:44:01.162603+00:00",
+      "response_ms": 864,
+      "checked_at_utc": "2026-12-03T07:46:15.738002+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -619,8 +628,8 @@
       "api": "https://naixxzy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 516,
-      "checked_at_utc": "2026-12-03T07:43:59.850253+00:00",
+      "response_ms": 454,
+      "checked_at_utc": "2026-12-03T07:46:14.790524+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -628,8 +637,8 @@
       "api": "https://api.xiaojizy.live/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 154,
-      "checked_at_utc": "2026-12-03T07:43:59.618305+00:00",
+      "response_ms": 128,
+      "checked_at_utc": "2026-12-03T07:46:14.664464+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -637,8 +646,8 @@
       "api": "https://xingba222.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 482,
-      "checked_at_utc": "2026-12-03T07:44:00.394976+00:00",
+      "response_ms": 453,
+      "checked_at_utc": "2026-12-03T07:46:15.244479+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -646,8 +655,8 @@
       "api": "https://xingba111.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 356,
-      "checked_at_utc": "2026-12-03T07:44:01.667108+00:00",
+      "response_ms": 3884,
+      "checked_at_utc": "2026-12-03T07:46:16.063029+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -655,8 +664,8 @@
       "api": "https://thzy1.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 771,
-      "checked_at_utc": "2026-12-03T07:44:00.153966+00:00",
+      "response_ms": 994,
+      "checked_at_utc": "2026-12-03T07:46:15.046149+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -664,8 +673,8 @@
       "api": "https://beiyong.slapibf.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 298,
-      "checked_at_utc": "2026-12-03T07:43:59.855892+00:00",
+      "response_ms": 253,
+      "checked_at_utc": "2026-12-03T07:46:14.792898+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -673,8 +682,8 @@
       "api": "https://slapibf.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 328,
-      "checked_at_utc": "2026-12-03T07:44:01.669396+00:00",
+      "response_ms": 310,
+      "checked_at_utc": "2026-12-03T07:46:16.079876+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -682,8 +691,8 @@
       "api": "https://www.xrbsp.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 983,
-      "checked_at_utc": "2026-12-03T07:44:01.765907+00:00",
+      "response_ms": 278,
+      "checked_at_utc": "2026-12-03T07:46:16.156953+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -691,8 +700,8 @@
       "api": "https://api.ddapi.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 199,
-      "checked_at_utc": "2026-12-03T07:44:00.083586+00:00",
+      "response_ms": 233,
+      "checked_at_utc": "2026-12-03T07:46:14.876153+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -700,8 +709,8 @@
       "api": "https://apiyutu.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 201,
-      "checked_at_utc": "2026-12-03T07:43:59.570767+00:00",
+      "response_ms": 203,
+      "checked_at_utc": "2026-12-03T07:46:14.534407+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -709,8 +718,8 @@
       "api": "http://fhapi9.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 587,
-      "checked_at_utc": "2026-12-03T07:43:59.612528+00:00",
+      "response_ms": 494,
+      "checked_at_utc": "2026-12-03T07:46:14.587865+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -718,8 +727,8 @@
       "api": "https://www.kxgav.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 940,
-      "checked_at_utc": "2026-12-03T07:44:00.366731+00:00",
+      "response_ms": 345,
+      "checked_at_utc": "2026-12-03T07:46:15.222467+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -727,8 +736,8 @@
       "api": "https://www.jingpinx.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 675,
-      "checked_at_utc": "2026-12-03T07:44:00.200148+00:00",
+      "response_ms": 948,
+      "checked_at_utc": "2026-12-03T07:46:15.082568+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -736,8 +745,8 @@
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 259,
-      "checked_at_utc": "2026-12-03T07:44:00.684806+00:00",
+      "response_ms": 160,
+      "checked_at_utc": "2026-12-03T07:46:15.277160+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -745,8 +754,8 @@
       "api": "https://api.douapi.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 205,
-      "checked_at_utc": "2026-12-03T07:44:00.022493+00:00",
+      "response_ms": 266,
+      "checked_at_utc": "2026-12-03T07:46:14.845747+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -754,8 +763,8 @@
       "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 276,
-      "checked_at_utc": "2026-12-03T07:44:01.784920+00:00",
+      "response_ms": 286,
+      "checked_at_utc": "2026-12-03T07:46:16.171480+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -763,8 +772,8 @@
       "api": "https://apilj.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1022,
-      "checked_at_utc": "2026-12-03T07:43:59.883983+00:00",
+      "response_ms": 751,
+      "checked_at_utc": "2026-12-03T07:46:14.816526+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -772,8 +781,8 @@
       "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 110,
-      "checked_at_utc": "2026-12-03T07:44:02.060753+00:00",
+      "response_ms": 42,
+      "checked_at_utc": "2026-12-03T07:46:16.458142+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -781,8 +790,8 @@
       "api": "https://www.gdlsp.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 372,
-      "checked_at_utc": "2026-12-03T07:44:01.846253+00:00",
+      "response_ms": 548,
+      "checked_at_utc": "2026-12-03T07:46:16.197141+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -790,8 +799,8 @@
       "api": "https://shayuapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1102,
-      "checked_at_utc": "2026-12-03T07:43:59.919241+00:00",
+      "response_ms": 864,
+      "checked_at_utc": "2026-12-03T07:46:14.836698+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -799,8 +808,17 @@
       "api": "https://91md.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 151,
-      "checked_at_utc": "2026-12-03T07:43:59.466312+00:00",
+      "response_ms": 190,
+      "checked_at_utc": "2026-12-03T07:46:14.474724+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🔞黄色仓库",
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 134,
+      "checked_at_utc": "2026-12-03T07:46:14.702896+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -808,8 +826,8 @@
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1293,
-      "checked_at_utc": "2026-12-03T07:44:00.091777+00:00",
+      "response_ms": 771,
+      "checked_at_utc": "2026-12-03T07:46:14.893021+00:00",
       "message": "HTTP 正常，返回 JSON；未验证实际播放"
     },
     {
@@ -817,17 +835,71 @@
       "api": "https://api.yparse.com/api/json",
       "status": "http_error",
       "http_status": 403,
-      "response_ms": 65,
-      "checked_at_utc": "2026-12-03T07:44:01.935806+00:00",
+      "response_ms": 76,
+      "checked_at_utc": "2026-12-03T07:46:16.214285+00:00",
       "message": "HTTP 请求失败"
+    },
+    {
+      "name": "优质资源库",
+      "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
+      "status": "invalid_response",
+      "http_status": 200,
+      "response_ms": 533,
+      "checked_at_utc": "2026-12-03T07:46:16.596627+00:00",
+      "message": "HTTP 可访问，但响应不是有效 JSON"
+    },
+    {
+      "name": "卧龙资源",
+      "api": "https://collect.wolongzyw.com/api.php/provide/vod",
+      "status": "invalid_response",
+      "http_status": 200,
+      "response_ms": 878,
+      "checked_at_utc": "2026-12-03T07:46:16.601787+00:00",
+      "message": "HTTP 可访问，但响应不是有效 JSON"
+    },
+    {
+      "name": "无限资源",
+      "api": "https://api.wuxianzy.net/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 58,
+      "checked_at_utc": "2026-12-03T07:46:16.546507+00:00",
+      "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "最色资源",
+      "api": "https://api.zuiseapi.com/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 57,
+      "checked_at_utc": "2026-12-03T07:46:16.539186+00:00",
+      "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "蜂巢片库",
+      "api": "https://api.fczy888.me/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 41,
+      "checked_at_utc": "2026-12-03T07:46:16.584296+00:00",
+      "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🎬OK资源",
+      "api": "https://api.okzyw.net/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 12089,
+      "checked_at_utc": "2026-12-03T07:46:16.290274+00:00",
+      "message": "TimeoutError: The read operation timed out"
     },
     {
       "name": "🎬卧龙资源",
       "api": "https://wolongzyw.com/api.php/provide/vod",
       "status": "invalid_response",
       "http_status": 200,
-      "response_ms": 618,
-      "checked_at_utc": "2026-12-03T07:43:58.115912+00:00",
+      "response_ms": 895,
+      "checked_at_utc": "2026-12-03T07:46:13.295848+00:00",
       "message": "HTTP 可访问，但响应不是有效 JSON"
     },
     {
@@ -835,8 +907,8 @@
       "api": "https://zy.sh0o.cn/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 100,
-      "checked_at_utc": "2026-12-03T07:44:00.925051+00:00",
+      "response_ms": 537,
+      "checked_at_utc": "2026-12-03T07:46:15.437376+00:00",
       "message": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
     },
     {
@@ -844,8 +916,8 @@
       "api": "https://wwzy.tv/api.php/provide/vod",
       "status": "invalid_response",
       "http_status": 200,
-      "response_ms": 578,
-      "checked_at_utc": "2026-12-03T07:43:59.034278+00:00",
+      "response_ms": 515,
+      "checked_at_utc": "2026-12-03T07:46:14.077058+00:00",
       "message": "HTTP 可访问，但响应不是有效 JSON"
     },
     {
@@ -853,8 +925,8 @@
       "api": "https://api.wwzy.tv/api.php/provide/vod",
       "status": "invalid_response",
       "http_status": 200,
-      "response_ms": 573,
-      "checked_at_utc": "2026-12-03T07:43:58.452430+00:00",
+      "response_ms": 545,
+      "checked_at_utc": "2026-12-03T07:46:13.512751+00:00",
       "message": "HTTP 可访问，但响应不是有效 JSON"
     },
     {
@@ -862,8 +934,8 @@
       "api": "https://caiji.dbzy5.com/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 219,
-      "checked_at_utc": "2026-12-03T07:43:58.115012+00:00",
+      "response_ms": 165,
+      "checked_at_utc": "2026-12-03T07:46:13.295191+00:00",
       "message": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
     },
     {
@@ -871,8 +943,8 @@
       "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 26,
-      "checked_at_utc": "2026-12-03T07:44:00.943643+00:00",
+      "response_ms": 88,
+      "checked_at_utc": "2026-12-03T07:46:15.462656+00:00",
       "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
@@ -880,8 +952,8 @@
       "api": "https://p2100.net/api.php/provide/vod",
       "status": "http_error",
       "http_status": 403,
-      "response_ms": 67,
-      "checked_at_utc": "2026-12-03T07:43:58.674732+00:00",
+      "response_ms": 93,
+      "checked_at_utc": "2026-12-03T07:46:13.564954+00:00",
       "message": "HTTP 请求失败"
     },
     {
@@ -889,8 +961,8 @@
       "api": "http://lbapiby.com/api.php/provide/vod",
       "status": "http_error",
       "http_status": 502,
-      "response_ms": 489,
-      "checked_at_utc": "2026-12-03T07:44:01.021090+00:00",
+      "response_ms": 362,
+      "checked_at_utc": "2026-12-03T07:46:15.550517+00:00",
       "message": "HTTP 请求失败"
     },
     {
@@ -898,8 +970,8 @@
       "api": "https://xzybb2.com/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 26,
-      "checked_at_utc": "2026-12-03T07:44:01.111632+00:00",
+      "response_ms": 76,
+      "checked_at_utc": "2026-12-03T07:46:15.664055+00:00",
       "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
@@ -907,8 +979,8 @@
       "api": "https://api.sexnguon.com/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 103,
-      "checked_at_utc": "2026-12-03T07:44:01.132568+00:00",
+      "response_ms": 63,
+      "checked_at_utc": "2026-12-03T07:46:15.697914+00:00",
       "message": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
@@ -916,8 +988,8 @@
       "api": "https://91jpzyw.com/api.php/provide/vod",
       "status": "invalid_response",
       "http_status": 200,
-      "response_ms": 124,
-      "checked_at_utc": "2026-12-03T07:44:00.969458+00:00",
+      "response_ms": 202,
+      "checked_at_utc": "2026-12-03T07:46:15.543980+00:00",
       "message": "HTTP 可访问，但响应不是有效 JSON"
     },
     {
@@ -925,8 +997,8 @@
       "api": "https://api.souavzyw.net/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 13,
-      "checked_at_utc": "2026-12-03T07:44:00.247515+00:00",
+      "response_ms": 46,
+      "checked_at_utc": "2026-12-03T07:46:15.111444+00:00",
       "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
@@ -934,8 +1006,8 @@
       "api": "https://siwazyw.tv/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 74,
-      "checked_at_utc": "2026-12-03T07:44:01.137525+00:00",
+      "response_ms": 242,
+      "checked_at_utc": "2026-12-03T07:46:15.700640+00:00",
       "message": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
@@ -943,26 +1015,17 @@
       "api": "https://www.yyzywcj.com/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 88,
-      "checked_at_utc": "2026-12-03T07:44:01.093253+00:00",
+      "response_ms": 247,
+      "checked_at_utc": "2026-12-03T07:46:15.587774+00:00",
       "message": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
-    },
-    {
-      "name": "🔞大地资源",
-      "api": "https://dadiapi.com/feifei",
-      "status": "invalid_response",
-      "http_status": 200,
-      "response_ms": 1914,
-      "checked_at_utc": "2026-12-03T07:44:00.682036+00:00",
-      "message": "HTTP 可访问，但响应不是有效 JSON"
     },
     {
       "name": "🔞百万资源",
       "api": "https://api.bwzyz.com/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 641,
-      "checked_at_utc": "2026-12-03T07:44:01.025484+00:00",
+      "response_ms": 1633,
+      "checked_at_utc": "2026-12-03T07:46:15.567654+00:00",
       "message": "URLError: <urlopen error [Errno 111] Connection refused>"
     },
     {
@@ -970,8 +1033,8 @@
       "api": "https://www.xxibaozyw.com/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 134,
-      "checked_at_utc": "2026-12-03T07:44:00.260892+00:00",
+      "response_ms": 171,
+      "checked_at_utc": "2026-12-03T07:46:15.141942+00:00",
       "message": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     {
@@ -979,18 +1042,9 @@
       "api": "https://www.xiangjiaozyw.com/api.php/provide/vod",
       "status": "request_error",
       "http_status": null,
-      "response_ms": 13,
-      "checked_at_utc": "2026-12-03T07:44:00.283039+00:00",
+      "response_ms": 58,
+      "checked_at_utc": "2026-12-03T07:46:15.157837+00:00",
       "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "🔞黄色仓库",
-      "api": "https://hsckzy.xyz/api.php/provide/vod",
-      "status": "http_error",
-      "http_status": 523,
-      "response_ms": 83,
-      "checked_at_utc": "2026-12-03T07:43:59.772245+00:00",
-      "message": "HTTP 请求失败"
     }
   ]
 }
