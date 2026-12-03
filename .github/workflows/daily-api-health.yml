@@ -22,29 +22,26 @@ concurrency:
 jobs:
   health-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Checkout aggregation branch
         uses: actions/checkout@v4
         with:
           ref: luna-source-aggregate
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Check API endpoints
+      - name: Check API endpoints and generate detailed report
         run: python scripts/check_api_health.py
-
-      - name: Publish daily health report
+      - name: Publish daily health report and history
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist/api-health-report.json dist/api-health-report.md
+          git add dist/api-health-report.json dist/api-health-report.md dist/api-health-history.json
           if git diff --cached --quiet; then
             echo "Health report unchanged."
           else
-            git commit -m "chore: publish daily API health report"
+            git commit -m "chore: publish detailed daily API health report"
             git push origin HEAD:luna-source-aggregate
           fi
