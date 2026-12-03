@@ -54,12 +54,16 @@
 | **LunaTV Base58 订阅**（推荐） | [点击获取 merged.txt](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.txt) |
 | **JSON 配置** | [点击获取 merged.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.json) |
 | **源状态报告** | [查看 health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/health-report.json) |
+| **API 健康报告（每日自动检测）** | [查看 api-health-report.md](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.md) |
+| **API 健康报告（JSON）** | [查看 api-health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.json) |
 
 **使用方法：** 复制对应订阅链接，在支持相应格式的客户端中添加为远程订阅即可。Base58 订阅适用于兼容 LunaTV 配置格式的客户端；JSON 文件可用于支持该配置结构的工具。
 
-- 自动更新：每 6 小时执行一次，也支持在 [Actions 工作流](https://github.com/qqzwqq/zwSelene/actions/workflows/update-luna-sources.yml) 页面手动运行。
+- 订阅源自动更新：每 6 小时执行一次，也支持在 [订阅聚合工作流](https://github.com/qqzwqq/zwSelene/actions/workflows/update-luna-sources.yml) 页面手动运行。
+- API 健康检测：每日 UTC 03:17 自动检测聚合列表中的 API，也支持在 [每日 API 健康检测工作流](https://github.com/qqzwqq/zwSelene/actions/workflows/daily-api-health.yml) 页面手动运行。
 - 源来自第三方社区维护仓库，源可访问不代表内容一定可播放或获得授权；请遵守当地法律法规及上游项目说明。
-- 首次成功聚合后，以上文件才会生成；若订阅暂时无法打开，请先查看 [Actions 运行记录](https://github.com/qqzwqq/zwSelene/actions/workflows/update-luna-sources.yml)。
+- 报告文件在首次对应任务成功运行后生成；若报告暂时无法打开，可查看对应工作流的运行记录。
+- API 健康报告检测的是列表接口 HTTP/JSON 响应，不等同于搜索、详情、播放地址或实际播放验证。
 
 ---
 
