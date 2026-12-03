@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Fetch, validate, merge and Base58-encode public LunaTV source configs."""
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+import urllib.error
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = json.loads((ROOT / "sources/upstreams.json").read_text(encoding="utf-8"))
+OUT = ROOT / "dist"
+RAW = ROOT / "sources" / "raw"
+ALPHABET = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
+TIMEOUT = 25
+UA = "zwSelene-LunaSourceAggregator/1.0"
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
+        data = response.read(5 * 1024 * 1024 + 1)
+    if len(data) > 5 * 1024 * 1024:
+        raise ValueError("source file exceeds 5 MiB")
+    return data.decode("utf-8-sig")
+
+def b58encode(data):
+    zeros = len(data) - len(data.lstrip(b"\0"))
+    number = int.from_bytes(data, "big")
+    encoded = ""
+    while number:
+        number, rem = divmod(number, 58)
+        encoded = ALPHABET[rem] + encoded
+    return "1" * zeros + (encoded or ("" if zeros else "1"))
+
+def canonical_api(api):
+    api = str(api or "").strip()
+    p = urlsplit(api)
+    if p.scheme not in ("http", "https") or not p.netloc:
+        return None
+    # Keep path and query intact; only normalize scheme/host casing and trailing slash.
+    return urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip("/"), p.query, ""))
+
+def load_feed(feed):
+    text = fetch(feed["url"])
+    raw_path = RAW / (re.sub(r"[^A-Za-z0-9_.-]+", "_", feed["name"]) + ".json")
+    raw_path.parent.mkdir(parents=True, exist_ok=True)
+    raw_path.write_text(text.rstrip() + "\n", encoding="utf-8")
+    obj = json.loads(text)
+    if not isinstance(obj, dict) or not isinstance(obj.get("api_site"), dict):
+        raise ValueError("JSON does not contain an api_site object")
+    return obj["api_site"]
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    RAW.mkdir(parents=True, exist_ok=True)
+    merged = {}
+    origins = {}
+    errors = []
+    fetched = 0
+
+    for feed in CONFIG["feeds"]:
+        try:
+            sites = load_feed(feed)
+            fetched += 1
+            for key, site in sites.items():
+                if not isinstance(site, dict):
+                    continue
+                api = canonical_api(site.get("api"))
+                if not api:
+                    continue
+                # Use normalized API URL as the de-duplication key.
+                if api in origins:
+                    origins[api].append(feed["name"])
+                    continue
+                item = dict(site)
+                item["api"] = api
+                merged[str(key)] = item
+                origins[api] = [feed["name"]]
+        except Exception as exc:
+            errors.append({"source": feed.get("name"), "url": feed.get("url"), "error": str(exc)})
+
+    if fetched == 0 or not merged:
+        raise RuntimeError("No valid upstream configuration was fetched; refusing to overwrite published output")
+
+    payload = {"cache_time": 7200, "api_site": merged}
+    (OUT / "merged.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    encoded = b58encode(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+    (OUT / "merged.txt").write_text(encoded + "\n", encoding="ascii")
+
+    report = {
+        "generated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "upstreams_total": len(CONFIG["feeds"]),
+        "upstreams_fetched": fetched,
+        "upstream_errors": errors,
+        "unique_sources": len(merged),
+        "duplicate_api_urls_removed": sum(max(0, len(v)-1) for v in origins.values()),
+        "sources": [
+            {"api": api, "name": merged[next(k for k,v in merged.items() if canonical_api(v.get("api")) == api)].get("name"),
+             "from": feeds}
+            for api, feeds in origins.items()
+        ]
+    }
+    (OUT / "health-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({k: report[k] for k in ("upstreams_total","upstreams_fetched","unique_sources","duplicate_api_urls_removed","upstream_errors")}, ensure_ascii=False))
+    if fetched == 0:
+        sys.exit(1)
+
+if __name__ == "__main__":
+    main()
