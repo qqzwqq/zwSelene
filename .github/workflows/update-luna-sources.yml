@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: luna-source-aggregate
+  group: luna-source-aggregate-write
   cancel-in-progress: false
 
 jobs:
