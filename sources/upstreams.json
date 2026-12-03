@@ -1,5 +1,5 @@
 {
-  "description": "Six public community catalogs. Preserve full categories including explicitly labeled 18+ entries; unwrap public ?url= proxy wrappers, deduplicate by normalized API endpoint, and run JSON health checks after every aggregation.",
+  "description": "Six public community catalogs. Preserve full categories including explicitly labeled 18+ entries; unwrap public ?url= proxy wrappers, deduplicate by normalized API endpoint, and run JSON health checks after every aggregation. Final sync after workflow changes.",
   "feeds": [
     {
       "name": "hafrey1/LunaTV-config (full)",
