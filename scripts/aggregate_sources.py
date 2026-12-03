@@ -91,8 +91,19 @@ def main():
                 if api in origins:
                     origins[api].append(feed["name"])
                     continue
-                item = dict(site)
-                item["api"] = api
+                # Emit only the three fields used by the known-good hafrey1
+                # LunaTV config format. Drop community annotations such as
+                # _comment / is_adult that some clients may not understand.
+                name = str(site.get("name") or key).strip()
+                detail = str(site.get("detail") or "").strip()
+                if not detail:
+                    parsed_api = urlsplit(api)
+                    detail = urlunsplit((parsed_api.scheme, parsed_api.netloc, "", "", ""))
+                item = {
+                    "name": name,
+                    "api": api,
+                    "detail": detail,
+                }
                 output_key = str(key)
                 if output_key in merged:
                     output_key = f"{key} ({urlsplit(api).netloc})"
