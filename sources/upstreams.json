@@ -1,17 +1,21 @@
 {
-  "description": "Third-party LunaTV/MoonTV source configuration feeds. Original sources are preserved by upstream URLs.",
+  "description": "Full public LunaTV/MoonTV source feeds. Keep all upstream categories, including explicitly labeled 18+ entries; no category-based filtering is applied.",
   "feeds": [
     {
-      "name": "hafrey1/LunaTV-config",
-      "url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/main/jin18.json"
+      "name": "hafrey1/LunaTV-config (full)",
+      "url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/main/LunaTV-config.json"
     },
     {
-      "name": "vodtv/api",
+      "name": "harrywang1912/lunatv-config (full)",
+      "url": "https://raw.githubusercontent.com/harrywang1912/lunatv-config/main/LunaTV-config.json"
+    },
+    {
+      "name": "twfans/lunatv-config (full)",
+      "url": "https://raw.githubusercontent.com/twfans/lunatv-config/main/LunaTV-config.json"
+    },
+    {
+      "name": "vodtv/api (jin18)",
       "url": "https://raw.githubusercontent.com/vodtv/api/main/jin18.json"
-    },
-    {
-      "name": "netput-web/LunaTV-config",
-      "url": "https://raw.githubusercontent.com/netput-web/LunaTV-config/main/jin18.json"
     }
   ]
 }
