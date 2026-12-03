@@ -1,0 +1,312 @@
+{
+  "generated_at_utc": "2026-12-03T07:34:51.417015+00:00",
+  "total": 33,
+  "reachable_json": 23,
+  "failed_or_unverified": 10,
+  "status_counts": {
+    "reachable_json": 23,
+    "invalid_response": 2,
+    "request_error": 5,
+    "http_error": 3
+  },
+  "note": "仅检测 API 列表接口的 HTTP/JSON 响应；不代表搜索、详情、播放地址或实际播放一定可用。",
+  "results": [
+    {
+      "name": "🎬-爱奇艺-",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 1297,
+      "checked_at_utc": "2026-12-03T07:34:49.440686+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬360 资源",
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 261,
+      "checked_at_utc": "2026-12-03T07:34:49.455295+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬iKun资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 155,
+      "checked_at_utc": "2026-12-03T07:34:49.442946+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬U酷影视",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 152,
+      "checked_at_utc": "2026-12-03T07:34:49.867051+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬光速资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 143,
+      "checked_at_utc": "2026-12-03T07:34:49.971686+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬如意资源",
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 1311,
+      "checked_at_utc": "2026-12-03T07:34:50.105480+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬新浪资源",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 564,
+      "checked_at_utc": "2026-12-03T07:34:49.704528+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬无尽资源",
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 80,
+      "checked_at_utc": "2026-12-03T07:34:49.658601+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬暴风资源",
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 521,
+      "checked_at_utc": "2026-12-03T07:34:49.556082+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬最大资源",
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 103,
+      "checked_at_utc": "2026-12-03T07:34:49.600848+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬极速资源",
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 196,
+      "checked_at_utc": "2026-12-03T07:34:49.461928+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 654,
+      "checked_at_utc": "2026-12-03T07:34:49.451274+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬电影天堂",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 306,
+      "checked_at_utc": "2026-12-03T07:34:49.448258+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬红牛资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 97,
+      "checked_at_utc": "2026-12-03T07:34:50.018851+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬茅台资源",
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 1111,
+      "checked_at_utc": "2026-12-03T07:34:49.441914+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬豪华资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 259,
+      "checked_at_utc": "2026-12-03T07:34:50.114976+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬速播资源",
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 439,
+      "checked_at_utc": "2026-12-03T07:34:49.738660+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬量子资源",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 1044,
+      "checked_at_utc": "2026-12-03T07:34:49.454294+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬金鹰点播",
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 104,
+      "checked_at_utc": "2026-12-03T07:34:49.754664+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬金鹰点播",
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 181,
+      "checked_at_utc": "2026-12-03T07:34:50.222573+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬非凡资源",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 781,
+      "checked_at_utc": "2026-12-03T07:34:49.464285+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬魔都动漫",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 368,
+      "checked_at_utc": "2026-12-03T07:34:50.077145+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬魔都资源",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 404,
+      "checked_at_utc": "2026-12-03T07:34:49.462855+00:00",
+      "message": "HTTP 正常，返回 JSON；未验证实际播放"
+    },
+    {
+      "name": "🎬卧龙资源",
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "status": "invalid_response",
+      "http_status": 200,
+      "response_ms": 780,
+      "checked_at_utc": "2026-12-03T07:34:49.442525+00:00",
+      "message": "HTTP 可访问，但响应不是有效 JSON"
+    },
+    {
+      "name": "🎬如意资源",
+      "api": "https://pz.168188.dpdns.org?url=https://cj.rycjapi.com/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 48,
+      "checked_at_utc": "2026-12-03T07:34:50.245567+00:00",
+      "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🎬旺旺资源",
+      "api": "https://api.wwzy.tv/api.php/provide/vod",
+      "status": "invalid_response",
+      "http_status": 200,
+      "response_ms": 667,
+      "checked_at_utc": "2026-12-03T07:34:49.716117+00:00",
+      "message": "HTTP 可访问，但响应不是有效 JSON"
+    },
+    {
+      "name": "🎬百度云zy",
+      "api": "https://pz.v88.qzz.io?url=https://api.apibdzy.com/api.php/provide/vod",
+      "status": "http_error",
+      "http_status": 404,
+      "response_ms": 352,
+      "checked_at_utc": "2026-12-03T07:34:50.115659+00:00",
+      "message": "HTTP 请求失败"
+    },
+    {
+      "name": "🎬百度云zy",
+      "api": "https://pz.168188.dpdns.org?url=https://api.apibdzy.com/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 43,
+      "checked_at_utc": "2026-12-03T07:34:50.293498+00:00",
+      "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🎬艾旦影视",
+      "api": "https://pz.v88.qzz.io?url=https://lovedan.net/api.php/provide/vod",
+      "status": "http_error",
+      "http_status": 404,
+      "response_ms": 1160,
+      "checked_at_utc": "2026-12-03T07:34:50.177918+00:00",
+      "message": "HTTP 请求失败"
+    },
+    {
+      "name": "🎬艾旦影视",
+      "api": "https://pz.168188.dpdns.org?url=https://lovedan.net/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 43,
+      "checked_at_utc": "2026-12-03T07:34:50.293725+00:00",
+      "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🎬豆瓣资源",
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 115,
+      "checked_at_utc": "2026-12-03T07:34:49.441344+00:00",
+      "message": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "name": "🎬豪华资源",
+      "api": "https://pz.168188.dpdns.org?url=https://hhzyapi.com/api.php/provide/vod",
+      "status": "request_error",
+      "http_status": null,
+      "response_ms": 25,
+      "checked_at_utc": "2026-12-03T07:34:50.268671+00:00",
+      "message": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🎬飘零资源",
+      "api": "https://p2100.net/api.php/provide/vod",
+      "status": "http_error",
+      "http_status": 403,
+      "response_ms": 113,
+      "checked_at_utc": "2026-12-03T07:34:49.858955+00:00",
+      "message": "HTTP 请求失败"
+    }
+  ]
+}
