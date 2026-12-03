@@ -1,5 +1,5 @@
 name: Daily API Health Check
-# Re-run the full catalog health scan after source-catalog expansion.
+# Daily scan includes the expanded six-feed catalog (115 unique VOD endpoints).
 
 on:
   push:
