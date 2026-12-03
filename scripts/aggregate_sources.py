@@ -50,6 +50,11 @@ def canonical_api(api):
     p = urlsplit(api)
     if p.scheme not in ("http", "https") or not p.netloc:
         return None
+    # Keep only recognizable VOD/API endpoints; exclude ordinary product pages
+    # and generic platform APIs accidentally present in community lists.
+    path_lower = p.path.lower()
+    if not any(token in path_lower for token in ("/provide/vod", "api.php", "apijson.php", "api.json", "/api/")):
+        return None
     # Ignore pagination-only parameters added by health probes.
     query = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if k.lower() not in ("ac", "pg")]
     return urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip("/"), urlencode(query), ""))
