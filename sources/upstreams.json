@@ -1,0 +1,17 @@
+{
+  "description": "Third-party LunaTV/MoonTV source configuration feeds. Original sources are preserved by upstream URLs.",
+  "feeds": [
+    {
+      "name": "hafrey1/LunaTV-config",
+      "url": "https://raw.githubusercontent.com/hafrey1/LunaTV-config/main/jin18.json"
+    },
+    {
+      "name": "vodtv/api",
+      "url": "https://raw.githubusercontent.com/vodtv/api/main/jin18.json"
+    },
+    {
+      "name": "netput-web/LunaTV-config",
+      "url": "https://raw.githubusercontent.com/netput-web/LunaTV-config/main/jin18.json"
+    }
+  ]
+}
