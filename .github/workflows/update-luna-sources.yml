@@ -1,0 +1,43 @@
+name: Update LunaTV Sources
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: luna-source-aggregate
+  cancel-in-progress: false
+
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout aggregation branch
+        uses: actions/checkout@v4
+        with:
+          ref: luna-source-aggregate
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and aggregate upstream feeds
+        run: python scripts/aggregate_sources.py
+
+      - name: Commit updated subscriptions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources dist
+          if git diff --cached --quiet; then
+            echo "No source changes."
+          else
+            git commit -m "chore: update aggregated LunaTV sources"
+            git push origin HEAD:luna-source-aggregate
+          fi
