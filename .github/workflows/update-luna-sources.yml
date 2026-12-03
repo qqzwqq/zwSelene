@@ -9,7 +9,7 @@ on:
       - "sources/upstreams.json"
       - ".github/workflows/update-luna-sources.yml"
   schedule:
-    - cron: "23 */6 * * *"
+    - cron: "0 2 * * *"
   workflow_dispatch:
 
 permissions:
