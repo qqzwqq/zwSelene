@@ -20,6 +20,10 @@
     {
       "name": "DaLongZhuaZi/moontv-config (community-tested additions)",
       "url": "https://raw.githubusercontent.com/DaLongZhuaZi/moontv-config/main/config.json"
+    },
+    {
+      "name": "shijianus/moontv-source (categorized catalog)",
+      "url": "https://raw.githubusercontent.com/shijianus/moontv-source/main/config.json"
     }
   ]
 }
