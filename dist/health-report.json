@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-03T07:43:32Z",
-  "upstreams_total": 5,
-  "upstreams_fetched": 5,
+  "generated_at_utc": "2026-12-03T07:44:51Z",
+  "upstreams_total": 6,
+  "upstreams_fetched": 6,
   "upstream_errors": [],
-  "unique_sources": 109,
-  "adult_labeled_sources": 45,
-  "other_sources": 64,
-  "duplicate_api_urls_removed": 245,
+  "unique_sources": 115,
+  "adult_labeled_sources": 44,
+  "other_sources": 71,
+  "duplicate_api_urls_removed": 298,
   "sources": [
     {
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
@@ -29,7 +29,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -77,7 +78,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -89,7 +91,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -124,7 +127,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -136,7 +140,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -160,7 +165,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -172,7 +178,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -184,7 +191,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -196,7 +204,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -208,7 +217,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -229,7 +239,8 @@
       "category": "general",
       "from": [
         "hafrey1/LunaTV-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -241,7 +252,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -265,7 +277,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -277,7 +290,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -289,7 +303,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -313,7 +328,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -326,7 +342,8 @@
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
         "DaLongZhuaZi/moontv-config (community-tested additions)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -338,7 +355,8 @@
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
         "DaLongZhuaZi/moontv-config (community-tested additions)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -349,7 +367,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -360,7 +379,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -371,7 +391,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -382,7 +403,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -415,7 +437,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -426,7 +449,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -437,7 +461,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -448,7 +473,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -459,7 +485,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -481,7 +508,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -492,7 +520,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -514,7 +543,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -536,7 +566,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -547,7 +578,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -624,7 +656,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -635,7 +668,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -657,7 +691,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -668,7 +703,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -679,7 +715,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -722,7 +759,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -733,7 +771,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -744,7 +783,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -759,16 +799,6 @@
       ]
     },
     {
-      "api": "https://dadiapi.com/feifei",
-      "name": "🔞大地资源",
-      "category": "18+",
-      "from": [
-        "hafrey1/LunaTV-config (full)",
-        "harrywang1912/lunatv-config (full)",
-        "twfans/lunatv-config (full)"
-      ]
-    },
-    {
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
       "name": "🔞色猫资源",
       "category": "18+",
@@ -776,7 +806,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -787,7 +818,8 @@
         "hafrey1/LunaTV-config (full)",
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -797,7 +829,8 @@
       "from": [
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -806,7 +839,8 @@
       "category": "general",
       "from": [
         "harrywang1912/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -817,7 +851,8 @@
         "harrywang1912/lunatv-config (full)",
         "twfans/lunatv-config (full)",
         "vodtv/api (jin18)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -826,7 +861,8 @@
       "category": "general",
       "from": [
         "harrywang1912/lunatv-config (full)",
-        "twfans/lunatv-config (full)"
+        "twfans/lunatv-config (full)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -853,7 +889,8 @@
       "category": "18+",
       "from": [
         "harrywang1912/lunatv-config (full)",
-        "twfans/lunatv-config (full)"
+        "twfans/lunatv-config (full)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -862,7 +899,8 @@
       "category": "18+",
       "from": [
         "harrywang1912/lunatv-config (full)",
-        "twfans/lunatv-config (full)"
+        "twfans/lunatv-config (full)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -871,7 +909,8 @@
       "category": "18+",
       "from": [
         "harrywang1912/lunatv-config (full)",
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -880,7 +919,8 @@
       "category": "18+",
       "from": [
         "harrywang1912/lunatv-config (full)",
-        "twfans/lunatv-config (full)"
+        "twfans/lunatv-config (full)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -889,7 +929,8 @@
       "category": "18+",
       "from": [
         "harrywang1912/lunatv-config (full)",
-        "twfans/lunatv-config (full)"
+        "twfans/lunatv-config (full)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -913,14 +954,6 @@
       "api": "https://dadiapi.com/api.php/provide/vod",
       "name": "🔞大地资源",
       "category": "18+",
-      "from": [
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
-      ]
-    },
-    {
-      "api": "https://api.1080zyku.com/inc/api_mac10.php",
-      "name": "🎬1080资源库",
-      "category": "general",
       "from": [
         "DaLongZhuaZi/moontv-config (community-tested additions)"
       ]
@@ -986,7 +1019,8 @@
       "name": "🎬非凡资源",
       "category": "general",
       "from": [
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -1002,7 +1036,8 @@
       "name": "🎬天涯影视",
       "category": "general",
       "from": [
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -1050,7 +1085,8 @@
       "name": "🔞杏吧资源",
       "category": "18+",
       "from": [
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -1058,7 +1094,8 @@
       "name": "🔞森林资源",
       "category": "18+",
       "from": [
-        "DaLongZhuaZi/moontv-config (community-tested additions)"
+        "DaLongZhuaZi/moontv-config (community-tested additions)",
+        "shijianus/moontv-source (categorized catalog)"
       ]
     },
     {
@@ -1123,6 +1160,70 @@
       "category": "18+",
       "from": [
         "DaLongZhuaZi/moontv-config (community-tested additions)"
+      ]
+    },
+    {
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "name": "建安资源",
+      "category": "general",
+      "from": [
+        "shijianus/moontv-source (categorized catalog)"
+      ]
+    },
+    {
+      "api": "https://www.huyaapi.com/api.php/provide/vod/at/json",
+      "name": "虎牙资源",
+      "category": "general",
+      "from": [
+        "shijianus/moontv-source (categorized catalog)"
+      ]
+    },
+    {
+      "api": "https://api.zuiseapi.com/api.php/provide/vod",
+      "name": "最色资源",
+      "category": "general",
+      "from": [
+        "shijianus/moontv-source (categorized catalog)"
+      ]
+    },
+    {
+      "api": "https://api.wuxianzy.net/api.php/provide/vod",
+      "name": "无限资源",
+      "category": "general",
+      "from": [
+        "shijianus/moontv-source (categorized catalog)"
+      ]
+    },
+    {
+      "api": "https://api.fczy888.me/api.php/provide/vod",
+      "name": "蜂巢片库",
+      "category": "general",
+      "from": [
+        "shijianus/moontv-source (categorized catalog)"
+      ]
+    },
+    {
+      "api": "https://api.1080zyku.com/inc/api.php/provide/vod",
+      "name": "优质资源库",
+      "category": "general",
+      "from": [
+        "shijianus/moontv-source (categorized catalog)"
+      ]
+    },
+    {
+      "api": "https://collect.wolongzyw.com/api.php/provide/vod",
+      "name": "卧龙资源",
+      "category": "general",
+      "from": [
+        "shijianus/moontv-source (categorized catalog)"
+      ]
+    },
+    {
+      "api": "https://api.ukuapi.com/api.php/provide/vod",
+      "name": "U酷资源",
+      "category": "general",
+      "from": [
+        "shijianus/moontv-source (categorized catalog)"
       ]
     }
   ]
