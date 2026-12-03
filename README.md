@@ -45,26 +45,129 @@
 
 ---
 
-## 📡 订阅地址（自动更新）
+## 📚 快速导航
 
-本分支自动聚合多个社区公开的 LunaTV / MoonTV **全量配置源**，**每 6 小时同步一次**。除上游 `full` 完整版配置外，还加入社区维护者整理并曾做过可用性筛选的补充清单；合并时会拆除 `?url=` 代理包装并按真实 API 地址去重，保留普通分类及上游明确标注的 **18+ 分类**。新增源仍须经过本项目每日健康检测。
+- [📡 LunaTV / MoonTV 订阅中心](#-lunatv--moontv-订阅中心)
+- [📊 API 健康报告](#-api-健康报告每日自动检测)
+- [🔄 自动更新与检测](#-自动更新与检测)
+- [✨ 客户端功能特性](#-功能特性)
+- [📱 支持平台](#-支持平台)
+- [📖 使用说明](#-使用说明)
+- [⚠️ 免责声明](#️-免责声明)
 
-| 类型 | 订阅地址 |
-|---|---|
-| **LunaTV Base58 订阅**（推荐） | [点击获取 merged.txt](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.txt) |
-| **JSON 配置** | [点击获取 merged.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.json) |
-| **源状态报告** | [查看 health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/health-report.json) |
-| **API 健康报告（每日自动检测）** | [查看 api-health-report.md](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.md) |
-| **API 健康报告（JSON）** | [查看 api-health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.json) |
+---
 
-**使用方法：** 复制对应订阅链接，在支持相应格式的客户端中添加为远程订阅即可。Base58 订阅适用于兼容 LunaTV 配置格式的客户端；JSON 文件可用于支持该配置结构的工具。
+---
 
-- 订阅源自动更新：每 6 小时执行一次，也支持在 [订阅聚合工作流](https://github.com/qqzwqq/zwSelene/actions/workflows/update-luna-sources.yml) 页面手动运行。
-- API 健康检测：每日 UTC 03:17 自动检测聚合列表中的 API，也支持在 [每日 API 健康检测工作流](https://github.com/qqzwqq/zwSelene/actions/workflows/daily-api-health.yml) 页面手动运行。
-- 聚合范围：包含上游全量配置中提供的普通影视、动漫、综艺及明确标注的 18+ 分类；18+ 内容仅限成年人使用，请勿向未成年人展示。上游未提供的内容不会凭空生成，源列表也不保证穷尽全网所有资源。
-- 源来自第三方社区维护仓库，源可访问不代表内容一定可播放或获得授权；请遵守当地法律法规及上游项目说明。
-- 报告文件在首次对应任务成功运行后生成；若报告暂时无法打开，可查看对应工作流的运行记录。
-- API 健康报告检测的是列表接口 HTTP/JSON 响应，不等同于搜索、详情、播放地址或实际播放验证。
+## 📡 LunaTV / MoonTV 订阅中心
+
+本分支持续聚合多个公开社区配置仓库，生成可直接查看、复制的订阅文件。当前版本共 **115 个去重 API 源**，其中 **71 个普通分类、44 个由上游明确标注的 18+ 分类**。每次更新都会重新抓取上游配置并按 API 地址去重。
+
+> **快速开始：** 如果客户端支持 LunaTV / MoonTV 的 Base58 订阅格式，优先复制下方「完整 Base58 订阅」。如果需要检查配置内容，请打开 JSON 文件。
+
+### 🚀 一键订阅
+
+| 类型 | 用途 | 订阅链接 |
+|---|---|---|
+| ⭐ **完整 Base58 订阅（推荐）** | 适用于支持 LunaTV Base58 配置的客户端 | [打开 / 复制 merged.txt](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.txt) |
+| **完整 JSON 配置** | 查看或导入原始 `api_site` 配置 | [打开 merged.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.json) |
+| **聚合源状态报告** | 查看上游抓取结果、去重数量和分类统计 | [查看 health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/health-report.json) |
+| **API 每日健康报告** | 查看各 API 的 HTTP / JSON 检测结果 | [查看 api-health-report.md](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.md) |
+| **API 健康报告 JSON** | 供程序读取检测数据 | [查看 api-health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.json) |
+
+**Base58 订阅地址（可直接复制）：**
+
+```text
+https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.txt
+```
+
+**JSON 配置地址：**
+
+```text
+https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.json
+```
+
+### 📦 当前源数量
+
+| 分类 | 数量 | 说明 |
+|---|---:|---|
+| 🎬 普通分类 | **71** | 上游未明确标记为成人内容的 API |
+| 🔞 18+ 分类 | **44** | 仅统计上游名称中明确标记成人 / 18+ 的 API |
+| **合计** | **115** | 按规范化 API 地址去重后的当前数量 |
+
+<details>
+<summary>🔍 查看聚合来源与处理规则</summary>
+
+当前配置聚合自多个社区公开仓库，包括：
+
+- [hafrey1/LunaTV-config](https://github.com/hafrey1/LunaTV-config)
+- [harrywang1912/lunatv-config](https://github.com/harrywang1912/lunatv-config)
+- [twfans/lunatv-config](https://github.com/twfans/lunatv-config)
+- [vodtv/api](https://github.com/vodtv/api)
+- [DaLongZhuaZi/moontv-config](https://github.com/DaLongZhuaZi/moontv-config)
+- [shijianus/moontv-source](https://github.com/shijianus/moontv-source)
+
+聚合处理规则：
+
+1. 尽可能保留上游完整配置，不因普通 / 18+ 分类而主动删减。
+2. 对 API 地址进行规范化，识别并拆除部分 `?url=` 代理包装，减少同一接口重复计数。
+3. 过滤明显不属于影视采集接口的普通网页地址。
+4. 上游配置抓取失败时记录错误，不把未抓取成功的配置伪装成有效结果。
+5. 新增源会进入健康检测；HTTP / JSON 正常不代表搜索、详情或播放一定可用。
+
+</details>
+
+<details>
+<summary>📖 如何使用订阅</summary>
+
+1. 复制上方完整 Base58 订阅地址。
+2. 打开支持 LunaTV / MoonTV 配置格式的客户端。
+3. 在远程订阅、配置导入或数据源设置中粘贴地址。
+4. 保存并刷新配置；如果客户端只接受 JSON，请使用上方 `merged.json` 地址。
+
+不同客户端的导入入口和格式支持可能不同，请以客户端自身说明为准。不要把 Base58 文本当作普通 JSON 文件导入。
+
+</details>
+
+---
+
+## 📊 API 健康报告（每日自动检测）
+
+健康检测会定期请求聚合列表中的 API，检查 HTTP 响应和 JSON 数据格式。**最近一次已生成报告**显示：
+
+| 检测项目 | 数量 |
+|---|---:|
+| 纳入检测的 API | **115** |
+| 返回正常 JSON | **91** |
+| 异常或待验证 | **24** |
+
+- [📄 在线查看完整检测明细](https://github.com/qqzwqq/zwSelene/blob/luna-source-aggregate/dist/api-health-report.md)
+- [📦 下载 JSON 检测数据](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.json)
+
+> 检测结果是最近一次扫描的快照，会随每日检测更新。返回 JSON 只说明接口在检测时能够响应，不等于站内有搜索结果、详情数据完整或视频能够播放。
+
+## 🔄 自动更新与检测
+
+| 任务 | 频率 / 触发方式 | 工作流 |
+|---|---|---|
+| 配置源聚合 | 每 6 小时自动运行，也可手动触发 | [订阅聚合工作流](https://github.com/qqzwqq/zwSelene/actions/workflows/update-luna-sources.yml) |
+| API 健康检测 | 每日自动运行，也可手动触发 | [每日健康检测工作流](https://github.com/qqzwqq/zwSelene/actions/workflows/daily-api-health.yml) |
+
+<details>
+<summary>🛠️ 手动更新 / 查看运行记录</summary>
+
+- [运行订阅聚合](https://github.com/qqzwqq/zwSelene/actions/workflows/update-luna-sources.yml)：打开工作流，点击 **Run workflow**。
+- [运行 API 健康检测](https://github.com/qqzwqq/zwSelene/actions/workflows/daily-api-health.yml)：打开工作流，点击 **Run workflow**。
+- 如果订阅文件暂时没有更新，请先查看对应 Actions 最近一次运行是否成功。
+
+</details>
+
+### ⚠️ 使用提醒
+
+- 配置源来自第三方社区，项目不控制上游服务的稳定性，也不保证所有源长期可用。
+- API 可访问不等于内容可播放或获得版权授权，请遵守所在地法律法规及上游项目规则。
+- 上游明确标注的 18+ 分类仅限成年人；请勿向未成年人展示或提供访问。
+- 本项目仅聚合公开配置数据，不托管、不存储、不提供音视频文件或媒体流。
 
 ---
 
