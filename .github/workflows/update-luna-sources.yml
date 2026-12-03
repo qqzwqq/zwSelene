@@ -1,6 +1,13 @@
 name: Update LunaTV Sources
 
 on:
+  push:
+    branches:
+      - luna-source-aggregate
+    paths:
+      - "scripts/**"
+      - "sources/upstreams.json"
+      - ".github/workflows/update-luna-sources.yml"
   schedule:
     - cron: "23 */6 * * *"
   workflow_dispatch:
