@@ -77,7 +77,15 @@ def main():
                     continue
                 item = dict(site)
                 item["api"] = api
-                merged[str(key)] = item
+                output_key = str(key)
+                if output_key in merged:
+                    output_key = f"{key} ({urlsplit(api).netloc})"
+                suffix = 2
+                base_key = output_key
+                while output_key in merged:
+                    output_key = f"{base_key} #{suffix}"
+                    suffix += 1
+                merged[output_key] = item
                 origins[api] = [feed["name"]]
         except Exception as exc:
             errors.append({"source": feed.get("name"), "url": feed.get("url"), "error": str(exc)})
