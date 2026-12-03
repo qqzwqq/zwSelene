@@ -22,7 +22,7 @@ concurrency:
 jobs:
   aggregate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Checkout aggregation branch
         uses: actions/checkout@v4
@@ -36,6 +36,9 @@ jobs:
 
       - name: Fetch and aggregate upstream feeds
         run: python scripts/aggregate_sources.py
+
+      - name: Check all aggregated API endpoints
+        run: python scripts/check_api_health.py
 
       - name: Commit updated subscriptions
         run: |
