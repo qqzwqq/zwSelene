@@ -1,15 +1,15 @@
 # API 健康报告（每日自动检测 API 状态）
 
-## API 状态（最新更新：2026-12-03 15:54:10 CST）
+## API 状态（最新更新：2026-12-03 15:54:38 CST）
 
 - 总 API 数量：115
-- 成功 API 数量：92
-- 失败 / 待验证 API 数量：23
-- 平均可用率（最近 30 天）：80.0%
-- 完美可用率（100%）：92 个
+- 成功 API 数量：91
+- 失败 / 待验证 API 数量：24
+- 平均可用率（最近 30 天）：79.1%
+- 完美可用率（100%）：91 个
 - 高可用率（80%-99%）：0 个
 - 多数可用率（50%-79%）：0 个
-- 低可用率（<50%）：23 个
+- 低可用率（<50%）：24 个
 
 > 成功/失败次数统计最近 30 天检测记录；➖ 表示当天无检测。搜索使用关键词「周星驰」独立测试。接口正常不代表实际播放可用。
 
@@ -23,7 +23,6 @@
 | ✅ | 🎬360 资源 | [关联](https://360zy.com) | [接口](https://360zy.com/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🎬IK | [关联](https://ikunzyapi.com) | [接口](https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🎬iKun资源 | [关联](https://ikunzy.com) | [接口](https://ikunzyapi.com/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
-| ✅ | 🎬OK资源 | [关联](https://okzyw.cc/index.php/label/help.html) | [接口](https://api.okzyw.net/api.php/provide/vod) | ❌ 搜索异常 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🎬U酷影视 | [关联](https://www.ukuzy.com) | [接口](https://api.ukuapi88.com/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🎬wujinapi无尽 | [关联](https://api.wujinapi.cc) | [接口](https://api.wujinapi.cc/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🎬优质资源 | [关联](https://1080zyk4.com) | [接口](https://api.yzzy-api.com/inc/apijson.php) | ✅ | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
@@ -71,7 +70,7 @@
 | ✅ | 🎬魔都动漫 | [关联](https://caiji.moduapi.cc) | [接口](https://caiji.moduapi.cc/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🎬魔都资源 | [关联](https://www.moduzy.net) | [接口](https://www.mdzyapi.com/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🎬鸭鸭资源 | [关联](https://yayazy3.com) | [接口](https://cj.yayazy.net/api.php/provide/vod) | ❌ 搜索异常 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
-| ✅ | 🎬黄色资源啊啊 | [关联](https://hsckzy888.com) | [接口](https://hsckzy888.com/api.php/provide/vod) | ❌ 搜索异常 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
+| ✅ | 🎬黄色资源啊啊 | [关联](https://hsckzy888.com) | [接口](https://hsckzy888.com/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🎬🔅樱花资源ᴴ | [关联](https://yhzy.cc) | [接口](https://yhzy.cc/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🔞 CK-资源 | [关联](https://ckzy.me) | [接口](https://ckzy.me/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
 | ✅ | 🔞-大奶子- | [关联](https://apidanaizi.com) | [接口](https://apidanaizi.com/api.php/provide/vod) | 无结果 | 1 | 0 | 100.0% | ➖➖➖➖➖➖✅ |
@@ -113,6 +112,7 @@
 | 🚨 | 无限资源 | [关联](https://wuxianzy.net) | [接口](https://api.wuxianzy.net/api.php/provide/vod) | ❌ 未验证 | 0 | 1 | 0.0% | ➖➖➖➖➖➖❌ |
 | 🚨 | 最色资源 | [关联](https://zuiseapi.com) | [接口](https://api.zuiseapi.com/api.php/provide/vod) | ❌ 未验证 | 0 | 1 | 0.0% | ➖➖➖➖➖➖❌ |
 | 🚨 | 蜂巢片库 | [关联](https://fczy888.me) | [接口](https://api.fczy888.me/api.php/provide/vod) | ❌ 未验证 | 0 | 1 | 0.0% | ➖➖➖➖➖➖❌ |
+| 🚨 | 🎬OK资源 | [关联](https://okzyw.cc/index.php/label/help.html) | [接口](https://api.okzyw.net/api.php/provide/vod) | ❌ 未验证 | 0 | 1 | 0.0% | ➖➖➖➖➖➖❌ |
 | 🚨 | 🎬卧龙资源 | [关联](https://wolongzyw.com) | [接口](https://wolongzyw.com/api.php/provide/vod) | ❌ 未验证 | 0 | 1 | 0.0% | ➖➖➖➖➖➖❌ |
 | 🚨 | 🎬山海资源 | [关联](https://zy.sh0o.cn) | [接口](https://zy.sh0o.cn/api.php/provide/vod) | ❌ 未验证 | 0 | 1 | 0.0% | ➖➖➖➖➖➖❌ |
 | 🚨 | 🎬旺旺短剧 | [关联](https://wwzy.tv) | [接口](https://wwzy.tv/api.php/provide/vod) | ❌ 未验证 | 0 | 1 | 0.0% | ➖➖➖➖➖➖❌ |
