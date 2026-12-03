@@ -1,269 +1,880 @@
 {
-  "generated_at_utc": "2026-12-03T07:34:07Z",
-  "upstreams_total": 3,
-  "upstreams_fetched": 2,
-  "upstream_errors": [
-    {
-      "source": "netput-web/LunaTV-config",
-      "url": "https://raw.githubusercontent.com/netput-web/LunaTV-config/main/jin18.json",
-      "error": "HTTP Error 404: Not Found"
-    }
-  ],
-  "unique_sources": 33,
-  "duplicate_api_urls_removed": 23,
+  "generated_at_utc": "2026-12-03T07:39:49Z",
+  "upstreams_total": 4,
+  "upstreams_fetched": 4,
+  "upstream_errors": [],
+  "unique_sources": 88,
+  "adult_labeled_sources": 40,
+  "other_sources": 48,
+  "duplicate_api_urls_removed": 165,
   "sources": [
     {
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "name": "🎬-爱奇艺-",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://caiji.dbzy5.com/api.php/provide/vod",
       "name": "🎬豆瓣资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "name": "🎬茅台资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://wolongzyw.com/api.php/provide/vod",
       "name": "🎬卧龙资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "name": "🎬iKun资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "name": "🎬电影天堂",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "name": "🎬猫眼资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "name": "🎬量子资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://360zyzz.com/api.php/provide/vod",
       "name": "🎬360 资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://jszyapi.com/api.php/provide/vod",
       "name": "🎬极速资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "name": "🎬魔都资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "name": "🎬非凡资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "name": "🎬暴风资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://api.zuidapi.com/api.php/provide/vod",
       "name": "🎬最大资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://api.wujinapi.me/api.php/provide/vod",
       "name": "🎬无尽资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "name": "🎬新浪资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://api.wwzy.tv/api.php/provide/vod",
       "name": "🎬旺旺资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://subocaiji.com/api.php/provide/vod",
       "name": "🎬速播资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
       "name": "🎬金鹰点播",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config"
+        "hafrey1/LunaTV-config (full)"
       ]
     },
     {
       "api": "https://p2100.net/api.php/provide/vod",
       "name": "🎬飘零资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "name": "🎬U酷影视",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "name": "🎬光速资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "name": "🎬红牛资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "name": "🎬魔都动漫",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config",
-        "vodtv/api"
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "name": "🎬如意资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config"
+        "hafrey1/LunaTV-config (full)"
       ]
     },
     {
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "name": "🎬豪华资源",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config"
+        "hafrey1/LunaTV-config (full)"
       ]
     },
     {
       "api": "https://pz.v88.qzz.io?url=https://api.apibdzy.com/api.php/provide/vod",
       "name": "🎬百度云zy",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config"
+        "hafrey1/LunaTV-config (full)"
       ]
     },
     {
       "api": "https://pz.v88.qzz.io?url=https://lovedan.net/api.php/provide/vod",
       "name": "🎬艾旦影视",
+      "category": "general",
       "from": [
-        "hafrey1/LunaTV-config"
+        "hafrey1/LunaTV-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "name": "🎬量子影视",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://zuidazy.me/api.php/provide/vod",
+      "name": "🎬最大点播",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "name": "🎬无尽影视",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://wwzy.tv/api.php/provide/vod",
+      "name": "🎬旺旺短剧",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.yzzy-api.com/inc/apijson.php",
+      "name": "🎬优质资源",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "name": "🎬虎牙资源",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
+      "name": "🎬鸭鸭资源",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "name": "🎬索尼资源",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "name": "🎬快车资源",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+      "name": "🎬闪电资源",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "name": "🎬樱花资源",
+      "category": "general",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://91md.me/api.php/provide/vod",
+      "name": "🔞麻豆视频",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://155api.com/api.php/provide/vod",
+      "name": "🔞155-资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://apiyutu.com/api.php/provide/vod",
+      "name": "🔞玉兔资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "http://fhapi9.com/api.php/provide/vod",
+      "name": "🔞番号资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "name": "🔞-老色逼-",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.xiaojizy.live/provide/vod",
+      "name": "🔞小鸡资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "name": "🔞黄色仓库",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "name": "🔞-大奶子-",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://jkunzyapi.com/api.php/provide/vod",
+      "name": "🔞jkun资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://lbapi9.com/api.php/provide/vod",
+      "name": "🔞乐播资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://naixxzy.com/api.php/provide/vod",
+      "name": "🔞奶香资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+      "name": "🔞森林资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://apilj.com/api.php/provide/vod",
+      "name": "🔞辣椒资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://shayuapi.com/api.php/provide/vod",
+      "name": "🔞鲨鱼资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.douapi.cc/api.php/provide/vod",
+      "name": "🔞豆豆资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.ddapi.cc/api.php/provide/vod",
+      "name": "🔞滴滴资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
+      "name": "🔞黑料资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://thzy1.me/api.php/provide/vod",
+      "name": "🔞桃花资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "name": "🔞精品资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://ckzy.me/api.php/provide/vod",
+      "name": "🔞 CK-资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.souavzyw.net/api.php/provide/vod",
+      "name": "🔞souavZY",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.xxibaozyw.com/api.php/provide/vod",
+      "name": "🔞细胞资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.xiangjiaozyw.com/api.php/provide/vod",
+      "name": "🔞香蕉资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.msnii.com/api/json.php",
+      "name": "🔞-美少女-",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.pgxdy.com/api/json.php",
+      "name": "🔞-黄AVZY",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.kxgav.com/api/json.php",
+      "name": "🔞白嫖资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://xingba222.com/api.php/provide/vod",
+      "name": "🔞杏吧资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)"
+      ]
+    },
+    {
+      "api": "https://dadiapi.com/feifei",
+      "name": "🔞大地资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
+      "name": "🔞色猫资源",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://aosikazy.com/api.php/provide/vod",
+      "name": "🔞-奥斯卡-",
+      "category": "18+",
+      "from": [
+        "hafrey1/LunaTV-config (full)",
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://tyyszy.com/api.php/provide/vod",
+      "name": "🎬天涯影视",
+      "category": "general",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://360zy.com/api.php/provide/vod",
+      "name": "🎬360 资源",
+      "category": "general",
+      "from": [
+        "harrywang1912/lunatv-config (full)"
       ]
     },
     {
       "api": "https://jinyingzy.com/api.php/provide/vod",
       "name": "🎬金鹰点播",
+      "category": "general",
       "from": [
-        "vodtv/api"
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://pz.168188.dpdns.org?url=https://cj.rycjapi.com/api.php/provide/vod",
       "name": "🎬如意资源",
+      "category": "general",
       "from": [
-        "vodtv/api"
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://pz.168188.dpdns.org?url=https://hhzyapi.com/api.php/provide/vod",
       "name": "🎬豪华资源",
+      "category": "general",
       "from": [
-        "vodtv/api"
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
       ]
     },
     {
       "api": "https://pz.168188.dpdns.org?url=https://api.apibdzy.com/api.php/provide/vod",
       "name": "🎬百度云zy",
+      "category": "general",
       "from": [
-        "vodtv/api"
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)",
+        "vodtv/api (jin18)"
+      ]
+    },
+    {
+      "api": "https://zy.sh0o.cn/api.php/provide/vod",
+      "name": "🎬山海资源",
+      "category": "general",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+      "name": "🎬金蝉影视",
+      "category": "general",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://91jpzyw.com/api.php/provide/vod",
+      "name": "🔞91-精品-",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "http://lbapiby.com/api.php/provide/vod",
+      "name": "🔞--AIvin-",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.bwzyz.com/api.php/provide/vod",
+      "name": "🔞百万资源",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.souavzy.vip/api.php/provide/vod",
+      "name": "🔞souavZY",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://www.yyzywcj.com/api.php/provide/vod",
+      "name": "🔞优优资源",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://xzybb2.com/api.php/provide/vod",
+      "name": "🔞-幸资源-",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://api.sexnguon.com/api.php/provide/vod",
+      "name": "🔞-色南国-",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://pz.168188.dpdns.org?url=https://xingba222.com/api.php/provide/vod",
+      "name": "🔞杏吧资源",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://siwazyw.tv/api.php/provide/vod",
+      "name": "🔞丝袜资源",
+      "category": "18+",
+      "from": [
+        "harrywang1912/lunatv-config (full)",
+        "twfans/lunatv-config (full)"
+      ]
+    },
+    {
+      "api": "https://pz.168188.dpdns.org?url=https://apilj.com/api.php/provide/vod",
+      "name": "🔞辣椒资源",
+      "category": "18+",
+      "from": [
+        "twfans/lunatv-config (full)"
       ]
     },
     {
       "api": "https://pz.168188.dpdns.org?url=https://lovedan.net/api.php/provide/vod",
       "name": "🎬艾旦影视",
+      "category": "general",
       "from": [
-        "vodtv/api"
+        "vodtv/api (jin18)"
       ]
     }
   ]
