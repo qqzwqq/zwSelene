@@ -45,6 +45,24 @@
 
 ---
 
+## 📡 订阅地址（自动更新）
+
+本分支会自动聚合社区公开的 LunaTV / MoonTV 影视源配置，**每 6 小时同步一次**。订阅地址集中放在这里，方便复制和导入：
+
+| 类型 | 订阅地址 |
+|---|---|
+| **LunaTV Base58 订阅**（推荐） | [点击获取 merged.txt](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.txt) |
+| **JSON 配置** | [点击获取 merged.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.json) |
+| **源状态报告** | [查看 health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/health-report.json) |
+
+**使用方法：** 复制对应订阅链接，在支持相应格式的客户端中添加为远程订阅即可。Base58 订阅适用于兼容 LunaTV 配置格式的客户端；JSON 文件可用于支持该配置结构的工具。
+
+- 自动更新：每 6 小时执行一次，也支持在 [Actions 工作流](https://github.com/qqzwqq/zwSelene/actions/workflows/update-luna-sources.yml) 页面手动运行。
+- 源来自第三方社区维护仓库，源可访问不代表内容一定可播放或获得授权；请遵守当地法律法规及上游项目说明。
+- 首次成功聚合后，以上文件才会生成；若订阅暂时无法打开，请先查看 [Actions 运行记录](https://github.com/qqzwqq/zwSelene/actions/workflows/update-luna-sources.yml)。
+
+---
+
 ## ✨ 功能特性
 
 ### 🎯 核心功能
