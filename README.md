@@ -72,7 +72,7 @@
 | ⭐ **完整 Base58 订阅（推荐）** | 适用于支持 LunaTV Base58 配置的客户端 | [打开 / 复制 merged.txt](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.txt) |
 | **完整 JSON 配置** | 查看或导入原始 `api_site` 配置 | [打开 merged.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/merged.json) |
 | **聚合源状态报告** | 查看上游抓取结果、去重数量和分类统计 | [查看 health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/health-report.json) |
-| **API 每日健康报告** | 查看各 API 的 HTTP / JSON 检测结果 | [查看 api-health-report.md](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.md) |
+| **API 每日健康报告** | 查看每个 API 的状态、搜索检测、成功率和 7 天趋势 | [查看 api-health-report.md](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.md) |
 | **API 健康报告 JSON** | 供程序读取检测数据 | [查看 api-health-report.json](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.json) |
 
 **Base58 订阅地址（可直接复制）：**
@@ -133,7 +133,7 @@ https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/mer
 
 ## 📊 API 健康报告（每日自动检测）
 
-健康检测会定期请求聚合列表中的 API，检查 HTTP 响应和 JSON 数据格式。**最近一次已生成报告**显示：
+健康检测会逐个检查聚合列表中的 API，并分别测试列表接口与搜索请求。报告采用参考项目的明细表格式，展示官网 / API 地址、搜索功能、最近 30 天累计成功与失败次数、成功率，以及最近 7 天每日趋势。新加入的 API 从首次检测开始累计。**最近一次已生成报告**显示：
 
 | 检测项目 | 数量 |
 |---|---:|
@@ -144,7 +144,7 @@ https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/mer
 - [📄 在线查看完整检测明细](https://github.com/qqzwqq/zwSelene/blob/luna-source-aggregate/dist/api-health-report.md)
 - [📦 下载 JSON 检测数据](https://raw.githubusercontent.com/qqzwqq/zwSelene/luna-source-aggregate/dist/api-health-report.json)
 
-> 检测结果是最近一次扫描的快照，会随每日检测更新。返回 JSON 只说明接口在检测时能够响应，不等于站内有搜索结果、详情数据完整或视频能够播放。
+> 检测结果会每日更新。成功率按最近 30 天的检测记录累计；7 天趋势中「➖」表示当天没有检测。「无搜索结果」表示搜索请求没有返回条目，不等同于接口故障。列表接口和搜索请求正常，也不代表详情数据完整或视频能够播放。
 
 ## 🔄 自动更新与检测
 
