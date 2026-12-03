@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: luna-api-health
+  group: luna-source-aggregate-write
   cancel-in-progress: false
 
 jobs:
