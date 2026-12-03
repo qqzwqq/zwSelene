@@ -16,6 +16,10 @@
     {
       "name": "vodtv/api (jin18)",
       "url": "https://raw.githubusercontent.com/vodtv/api/main/jin18.json"
+    },
+    {
+      "name": "DaLongZhuaZi/moontv-config (community-tested additions)",
+      "url": "https://raw.githubusercontent.com/DaLongZhuaZi/moontv-config/main/config.json"
     }
   ]
 }
