@@ -1,0 +1,270 @@
+{
+  "generated_at_utc": "2026-12-03T07:22:57Z",
+  "upstreams_total": 3,
+  "upstreams_fetched": 2,
+  "upstream_errors": [
+    {
+      "source": "netput-web/LunaTV-config",
+      "url": "https://raw.githubusercontent.com/netput-web/LunaTV-config/main/jin18.json",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "unique_sources": 33,
+  "duplicate_api_urls_removed": 23,
+  "sources": [
+    {
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "name": "🎬-爱奇艺-",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+      "name": "🎬豆瓣资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "name": "🎬茅台资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://wolongzyw.com/api.php/provide/vod",
+      "name": "🎬卧龙资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "name": "🎬iKun资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "name": "🎬电影天堂",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "name": "🎬猫眼资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "name": "🎬量子资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://360zyzz.com/api.php/provide/vod",
+      "name": "🎬360 资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://jszyapi.com/api.php/provide/vod",
+      "name": "🎬极速资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "name": "🎬魔都资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "name": "🎬非凡资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "name": "🎬暴风资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "name": "🎬最大资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "name": "🎬无尽资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "name": "🎬新浪资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://api.wwzy.tv/api.php/provide/vod",
+      "name": "🎬旺旺资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://subocaiji.com/api.php/provide/vod",
+      "name": "🎬速播资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+      "name": "🎬金鹰点播",
+      "from": [
+        "hafrey1/LunaTV-config"
+      ]
+    },
+    {
+      "api": "https://p2100.net/api.php/provide/vod",
+      "name": "🎬飘零资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "name": "🎬U酷影视",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "name": "🎬光速资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "name": "🎬红牛资源",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "name": "🎬魔都动漫",
+      "from": [
+        "hafrey1/LunaTV-config",
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://cj.rycjapi.com/api.php/provide/vod",
+      "name": "🎬如意资源",
+      "from": [
+        "hafrey1/LunaTV-config"
+      ]
+    },
+    {
+      "api": "https://hhzyapi.com/api.php/provide/vod",
+      "name": "🎬豪华资源",
+      "from": [
+        "hafrey1/LunaTV-config"
+      ]
+    },
+    {
+      "api": "https://pz.v88.qzz.io?url=https://api.apibdzy.com/api.php/provide/vod",
+      "name": "🎬百度云zy",
+      "from": [
+        "hafrey1/LunaTV-config"
+      ]
+    },
+    {
+      "api": "https://pz.v88.qzz.io?url=https://lovedan.net/api.php/provide/vod",
+      "name": "🎬艾旦影视",
+      "from": [
+        "hafrey1/LunaTV-config"
+      ]
+    },
+    {
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "name": "🎬金鹰点播",
+      "from": [
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://pz.168188.dpdns.org?url=https://cj.rycjapi.com/api.php/provide/vod",
+      "name": "🎬如意资源",
+      "from": [
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://pz.168188.dpdns.org?url=https://hhzyapi.com/api.php/provide/vod",
+      "name": "🎬豪华资源",
+      "from": [
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://pz.168188.dpdns.org?url=https://api.apibdzy.com/api.php/provide/vod",
+      "name": "🎬百度云zy",
+      "from": [
+        "vodtv/api"
+      ]
+    },
+    {
+      "api": "https://pz.168188.dpdns.org?url=https://lovedan.net/api.php/provide/vod",
+      "name": "🎬艾旦影视",
+      "from": [
+        "vodtv/api"
+      ]
+    }
+  ]
+}
