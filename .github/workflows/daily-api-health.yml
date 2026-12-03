@@ -1,6 +1,13 @@
 name: Daily API Health Check
 
 on:
+  push:
+    branches:
+      - luna-source-aggregate
+    paths:
+      - "scripts/check_api_health.py"
+      - "dist/merged.json"
+      - ".github/workflows/daily-api-health.yml"
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
