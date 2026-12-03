@@ -1,5 +1,5 @@
 {
-  "description": "Full public LunaTV/MoonTV source feeds. Keep all upstream categories, including explicitly labeled 18+ entries; no category-based filtering is applied.",
+  "description": "Six public community catalogs. Preserve full categories including explicitly labeled 18+ entries; unwrap public ?url= proxy wrappers, deduplicate by normalized API endpoint, and run JSON health checks after every aggregation.",
   "feeds": [
     {
       "name": "hafrey1/LunaTV-config (full)",
