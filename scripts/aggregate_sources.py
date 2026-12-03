@@ -98,21 +98,25 @@ def main():
     encoded = b58encode(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
     (OUT / "merged.txt").write_text(encoded + "\n", encoding="ascii")
 
+    adult_count = sum(1 for site in merged.values() if re.search(r"🔞|成人|18\\+", str(site.get("name", "")) + " " + str(site.get("category", "")), re.I))
     report = {
         "generated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "upstreams_total": len(CONFIG["feeds"]),
         "upstreams_fetched": fetched,
         "upstream_errors": errors,
         "unique_sources": len(merged),
+        "adult_labeled_sources": adult_count,
+        "other_sources": len(merged) - adult_count,
         "duplicate_api_urls_removed": sum(max(0, len(v)-1) for v in origins.values()),
         "sources": [
             {"api": api, "name": merged[next(k for k,v in merged.items() if canonical_api(v.get("api")) == api)].get("name"),
+             "category": ("18+" if re.search(r"🔞|成人|18\\+", str(merged[next(k for k,v in merged.items() if canonical_api(v.get("api")) == api)].get("name", "")), re.I) else "general"),
              "from": feeds}
             for api, feeds in origins.items()
         ]
     }
     (OUT / "health-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({k: report[k] for k in ("upstreams_total","upstreams_fetched","unique_sources","duplicate_api_urls_removed","upstream_errors")}, ensure_ascii=False))
+    print(json.dumps({k: report[k] for k in ("upstreams_total","upstreams_fetched","unique_sources","adult_labeled_sources","other_sources","duplicate_api_urls_removed","upstream_errors")}, ensure_ascii=False))
     if fetched == 0:
         sys.exit(1)
 
