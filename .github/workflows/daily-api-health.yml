@@ -1,4 +1,5 @@
 name: Daily API Health Check
+# Re-run the full catalog health scan after source-catalog expansion.
 
 on:
   push:
