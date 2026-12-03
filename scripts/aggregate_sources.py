@@ -8,7 +8,7 @@ import time
 import urllib.request
 import urllib.error
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "sources/upstreams.json").read_text(encoding="utf-8"))
@@ -37,11 +37,22 @@ def b58encode(data):
 
 def canonical_api(api):
     api = str(api or "").strip()
+    # Community feeds sometimes wrap the real API in a public CORS proxy (?url=...).
+    # Unwrap for identity/deduplication so the same provider is not counted twice.
+    for _ in range(3):
+        p = urlsplit(api)
+        if p.scheme not in ("http", "https") or not p.netloc:
+            return None
+        wrapped = next((v for k, v in parse_qsl(p.query, keep_blank_values=True) if k.lower() == "url" and v), None)
+        if not wrapped:
+            break
+        api = wrapped.strip()
     p = urlsplit(api)
     if p.scheme not in ("http", "https") or not p.netloc:
         return None
-    # Keep path and query intact; only normalize scheme/host casing and trailing slash.
-    return urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip("/"), p.query, ""))
+    # Ignore pagination-only parameters added by health probes.
+    query = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if k.lower() not in ("ac", "pg")]
+    return urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip("/"), urlencode(query), ""))
 
 def load_feed(feed):
     text = fetch(feed["url"])
