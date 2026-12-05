@@ -4063,6 +4063,588 @@
           }
         }
       }
+    ],
+    "2026-12-05": [
+      {
+        "checked_at_utc": "2026-12-05T12:12:26.649793+00:00",
+        "results": {
+          "iqiyizyapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "dbzy.tv": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "mtzy.me": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "格式不匹配"
+          },
+          "wolongzyw.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "ikunzy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "dyttzyapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www.maoyanzy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "cj.lzcaiji.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "支持搜索"
+          },
+          "360zy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "jszyapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www.moduzy.net": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "ffzyapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "bfzy.tv": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "支持搜索"
+          },
+          "zuida.xyz": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "支持搜索"
+          },
+          "wujinzy.me": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "xinlangapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "api.wwzy.tv": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "www.subozy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "jinyingzy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "p2100.net": {
+            "ok": false,
+            "status": "http_error",
+            "search_status": "未验证"
+          },
+          "api.ukuapi88.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "api.guangsuapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www.hongniuzy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "caiji.moduapi.cc": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www.ryzyw.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "格式不匹配"
+          },
+          "www.haohuazy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "bdzy1.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "lovedan.net": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "lzizy.net": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "支持搜索"
+          },
+          "zuidazy.co": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "支持搜索"
+          },
+          "wujinzy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "wwzy.tv": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "1080zyk4.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "支持搜索"
+          },
+          "www.huyaapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "yayazy3.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "suonizy.net": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "kuaichezy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "shandianzy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "yhzy.cc": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "91md.me": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "155zy2.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "apiyutu.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "fhapi9.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "apilsbzy1.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "xiaojizy.live": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "hsckzy.xyz": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "apidanaizi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "jkunzyapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "lbapi9.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "Naixxzy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "slapibf.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "apilj.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "shayuapi.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "doudouzy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "didizy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "heiliaozy.cc": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "thzy8.me": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www.jingpinx.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "ckzy.me": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "souavzyw.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "www.xxibaozyw.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "xiangjiaozyw.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "www.msnii.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www.pgxdy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www.kxgav.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "xingba111.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "semaozy1.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "aosikazy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "tyyszy.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "360zy.com (360zy.com)": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "jinyingzy.com (jinyingzy.com)": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "zy.sh0o.cn": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "zy.jinchancaiji.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "91jpzyw.com": {
+            "ok": false,
+            "status": "http_error",
+            "search_status": "未验证"
+          },
+          "lbapiby.com": {
+            "ok": false,
+            "status": "http_error",
+            "search_status": "未验证"
+          },
+          "api.bwzym3u8.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "api.souavzy.vip": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "www.yyzywcj.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "xzytv.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "api.sexnguon.com": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "siwazyw.tv": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "dadizy11.com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "api_wujinapi_cc": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "api_wujinapi_net": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "api_niuniuzy_me": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "api_1080zyku_com_2": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "支持搜索"
+          },
+          "jyzyapi_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "jyzyapi_com_2": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "sdzyapi_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "cj_ffzyapi_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "ikunzyapi_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "tyyszyapi_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "yonghu_ffzyapi8_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "subocj_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "ffzy5_tv": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "hsckzy888_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "yhzy_cc": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "xingba111_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "slapibf_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www_xrbsp_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "hhzyapi_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "www_gdlsp_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "api_yparse_com": {
+            "ok": false,
+            "status": "http_error",
+            "search_status": "未验证"
+          },
+          "api_okzyw_net": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "cdn_dzzyapi_com": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "api_wsyzy_net": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "搜索异常"
+          },
+          "jyzyapi_com_jinyingm3u8": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "jacloud": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "支持搜索"
+          },
+          "huya": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          },
+          "zuise": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "wuxian": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "fczy": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "zyku1080": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "wolong": {
+            "ok": false,
+            "status": "request_error",
+            "search_status": "未验证"
+          },
+          "uku": {
+            "ok": true,
+            "status": "reachable_json",
+            "search_status": "无搜索结果"
+          }
+        }
+      }
     ]
   }
 }
