@@ -9,7 +9,7 @@ on:
       source_ref:
         description: "要构建的 zwSelene-Source 源码分支"
         required: true
-        default: "feature-home-recommend-update-download"
+        default: "main"
         type: string
 
 permissions:
