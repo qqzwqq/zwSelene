@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       source_ref:
-        description: "源码分支（main=正式源码；custom/branding-live-optimization=本次品牌与直播优化预览）"
+        description: "要构建的 zwSelene-Source 源码分支"
         required: true
-        default: "main"
+        default: "feature-home-recommend-update-download"
         type: string
 
 permissions:
@@ -118,22 +118,32 @@ jobs:
           echo "y" | sdkmanager --install "ndk;${{ env.NDK_VERSION }}"
           echo "y" | sdkmanager --install "ndk;${{ env.NDK_VERSION_DEPS }}"
 
-      - name: Write sign info
+      - name: Prepare Selene Android release signing key
         if: matrix.name == 'android'
+        env:
+          KEYSTORE_BASE64: ${{ secrets.SELENE_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.SELENE_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.SELENE_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.SELENE_KEY_PASSWORD }}
         run: |
-          if [ ! -z "${{ secrets.SIGNING_KEY }}" ]; then
-            echo "Writing signing configuration..."
-            echo ${{ secrets.SIGNING_KEY }} | base64 --decode > ${{ github.workspace }}/key.jks
-            cat > android/key.properties << EOF
-          storePassword=${{ secrets.KEY_STORE_PASSWORD }}
-          keyPassword=${{ secrets.KEY_PASSWORD }}
-          keyAlias=${{ secrets.ALIAS }}
-          storeFile=${{ github.workspace }}/key.jks
+          set -euo pipefail
+          for name in KEYSTORE_BASE64 STORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do
+            if [ -z "${!name:-}" ]; then
+              echo "::error::Missing required repository secret: ${name}"
+              exit 1
+            fi
+          done
+
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$GITHUB_WORKSPACE/key.jks"
+          test -s "$GITHUB_WORKSPACE/key.jks"
+
+          cat > android/key.properties <<EOF
+          storePassword=$STORE_PASSWORD
+          keyPassword=$KEY_PASSWORD
+          keyAlias=$KEY_ALIAS
+          storeFile=$GITHUB_WORKSPACE/key.jks
           EOF
-            echo "Signing configuration written successfully"
-          else
-            echo "WARNING: SIGNING_KEY secret is not set!"
-          fi
+          echo "Selene Android release signing key configured."
         shell: bash
 
       - name: Build with build.sh (Android/macOS/iOS)
@@ -142,6 +152,35 @@ jobs:
           chmod +x build.sh
           ./build.sh ${{ matrix.build-args }}
         shell: bash
+
+      - name: Verify Android release APK signing certificate
+        if: matrix.name == 'android'
+        shell: bash
+        run: |
+          set -euo pipefail
+          BUILD_TOOLS="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n 1)"
+          APKSIGNER="$BUILD_TOOLS/apksigner"
+          EXPECTED_CERT_SHA256="eb2329baa4d6063cc20fc18b0241296ccffe67db0a98213e9bd59c82ba5b8f59"
+
+          shopt -s nullglob
+          APK_FILES=(dist/selene-*-armv*.apk)
+          if [ "${#APK_FILES[@]}" -eq 0 ]; then
+            echo "::error::No Android release APKs found in dist/"
+            exit 1
+          fi
+
+          for apk in "${APK_FILES[@]}"; do
+            echo "::group::Signing certificate: $(basename "$apk")"
+            CERT_OUTPUT="$("$APKSIGNER" verify --print-certs "$apk" 2>&1)"
+            printf '%s\\n' "$CERT_OUTPUT"
+            ACTUAL_CERT_SHA256="$(printf '%s\\n' "$CERT_OUTPUT" | awk -F': ' '/Signer #1 certificate SHA-256 digest:/ {print tolower($2); exit}' | tr -d ':')"
+            if [ "$ACTUAL_CERT_SHA256" != "$EXPECTED_CERT_SHA256" ]; then
+              echo "::error::Unexpected signing certificate for $(basename "$apk")."
+              exit 1
+            fi
+            echo "Signing certificate fingerprint matches the Selene keystore."
+            echo "::endgroup::"
+          done
 
       - name: Build on Windows
         if: matrix.name == 'windows-amd64'
