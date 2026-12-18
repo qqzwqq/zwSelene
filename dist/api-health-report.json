@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-17T10:00:43.490375+00:00",
-  "generated_at_cst": "2026-12-17 18:00:43 CST",
+  "generated_at_utc": "2026-12-18T09:48:35.280489+00:00",
+  "generated_at_cst": "2026-12-18 17:48:35 CST",
   "total": 115,
-  "reachable_json": 90,
-  "failed_or_unverified": 25,
+  "reachable_json": 91,
+  "failed_or_unverified": 24,
   "average_success_rate_30d": 78.8,
   "rate_buckets": {
     "100%": 81,
@@ -20,7 +20,7 @@
       "api": "https://api.ukuapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 137,
+      "response_ms": 189,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -32,7 +32,7 @@
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 615,
+      "response_ms": 397,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -44,7 +44,7 @@
       "api": "https://www.huyaapi.com/api.php/provide/vod/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 476,
+      "response_ms": 530,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -56,7 +56,7 @@
       "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1760,
+      "response_ms": 1333,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -68,7 +68,7 @@
       "api": "https://360zyzz.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 262,
+      "response_ms": 267,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -80,7 +80,7 @@
       "api": "https://360zy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 784,
+      "response_ms": 612,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -92,7 +92,7 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 119,
+      "response_ms": 184,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -104,7 +104,7 @@
       "api": "https://ikunzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 223,
+      "response_ms": 249,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -116,7 +116,7 @@
       "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 184,
+      "response_ms": 372,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -128,7 +128,7 @@
       "api": "https://api.wujinapi.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 230,
+      "response_ms": 270,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -140,7 +140,7 @@
       "api": "https://api.yzzy-api.com/inc/apijson.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 567,
+      "response_ms": 620,
       "search_status": "支持搜索",
       "search_count": 1,
       "message": "列表接口返回有效 JSON"
@@ -152,7 +152,7 @@
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 96,
+      "response_ms": 151,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -164,7 +164,7 @@
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 162,
+      "response_ms": 214,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -176,7 +176,7 @@
       "api": "https://tyyszy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 166,
+      "response_ms": 133,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -189,7 +189,7 @@
       "api": "https://tyyszyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 227,
+      "response_ms": 271,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -202,7 +202,7 @@
       "api": "https://cj.rycjapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1810,
+      "response_ms": 1470,
       "search_status": "格式不匹配",
       "search_count": null,
       "message": "列表接口返回有效 JSON"
@@ -214,7 +214,7 @@
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 272,
+      "response_ms": 297,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -227,7 +227,7 @@
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 293,
+      "response_ms": 138,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -239,7 +239,7 @@
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 239,
+      "response_ms": 291,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -251,7 +251,7 @@
       "api": "https://api.wujinapi.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 105,
+      "response_ms": 189,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -263,7 +263,7 @@
       "api": "https://api.wujinapi.net/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 203,
+      "response_ms": 265,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -275,7 +275,7 @@
       "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 139,
+      "response_ms": 214,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -287,7 +287,7 @@
       "api": "https://api.wsyzy.net/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 264,
+      "response_ms": 286,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -300,7 +300,7 @@
       "api": "https://bfzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 297,
+      "response_ms": 569,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -312,7 +312,7 @@
       "api": "https://zuidazy.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 204,
+      "response_ms": 278,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -324,7 +324,7 @@
       "api": "https://api.zuidapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 243,
+      "response_ms": 122,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -336,7 +336,7 @@
       "api": "https://jszyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 164,
+      "response_ms": 170,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -348,7 +348,7 @@
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 464,
+      "response_ms": 403,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -361,7 +361,7 @@
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 234,
+      "response_ms": 334,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -374,7 +374,7 @@
       "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 812,
+      "response_ms": 1069,
       "search_status": "支持搜索",
       "search_count": 2,
       "message": "列表接口返回有效 JSON"
@@ -386,7 +386,7 @@
       "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 414,
+      "response_ms": 302,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -398,7 +398,7 @@
       "api": "https://api.1080zyku.com/inc/apijson.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 329,
+      "response_ms": 498,
       "search_status": "支持搜索",
       "search_count": 1,
       "message": "列表接口返回有效 JSON"
@@ -410,7 +410,7 @@
       "api": "https://suoniapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 231,
+      "response_ms": 92,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -423,7 +423,7 @@
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 84,
+      "response_ms": 277,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -435,7 +435,7 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1337,
+      "response_ms": 1365,
       "search_status": "格式不匹配",
       "search_count": null,
       "message": "列表接口返回有效 JSON"
@@ -447,7 +447,7 @@
       "api": "https://www.huyaapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 130,
+      "response_ms": 191,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -459,7 +459,7 @@
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 265,
+      "response_ms": 304,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -471,7 +471,7 @@
       "api": "https://subocaiji.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 547,
+      "response_ms": 673,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -483,7 +483,7 @@
       "api": "https://subocj.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 709,
+      "response_ms": 867,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -495,7 +495,7 @@
       "api": "https://cj.lziapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1285,
+      "response_ms": 1120,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -507,7 +507,7 @@
       "api": "https://cj.lzcaiji.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1231,
+      "response_ms": 1978,
       "search_status": "支持搜索",
       "search_count": 20,
       "message": "列表接口返回有效 JSON"
@@ -519,7 +519,7 @@
       "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 87,
+      "response_ms": 144,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -531,7 +531,7 @@
       "api": "https://jinyingzy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 178,
+      "response_ms": 309,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -543,7 +543,7 @@
       "api": "https://jyzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 71,
+      "response_ms": 121,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -555,7 +555,7 @@
       "api": "https://jyzyapi.com/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 73,
+      "response_ms": 110,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -567,7 +567,7 @@
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 188,
+      "response_ms": 296,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -580,7 +580,7 @@
       "api": "https://sdzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 214,
+      "response_ms": 315,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -593,7 +593,7 @@
       "api": "https://api.ffzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1343,
+      "response_ms": 1051,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -605,7 +605,7 @@
       "api": "https://cj.ffzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1455,
+      "response_ms": 988,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -617,7 +617,7 @@
       "api": "https://ffzy5.tv/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 743,
+      "response_ms": 861,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -629,7 +629,7 @@
       "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 188,
+      "response_ms": 289,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -641,7 +641,7 @@
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 370,
+      "response_ms": 634,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -653,7 +653,7 @@
       "api": "https://cj.yayazy.net/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 237,
+      "response_ms": 261,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -666,7 +666,7 @@
       "api": "https://yhzy.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 487,
+      "response_ms": 438,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -678,7 +678,7 @@
       "api": "https://ckzy.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 215,
+      "response_ms": 355,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -690,7 +690,7 @@
       "api": "https://apidanaizi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 379,
+      "response_ms": 440,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -702,7 +702,7 @@
       "api": "https://aosikazy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1077,
+      "response_ms": 343,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -715,7 +715,7 @@
       "api": "https://www.msnii.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 255,
+      "response_ms": 1085,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -727,7 +727,7 @@
       "api": "https://apilsbzy1.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 140,
+      "response_ms": 234,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -739,7 +739,7 @@
       "api": "https://www.pgxdy.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 288,
+      "response_ms": 903,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -751,7 +751,7 @@
       "api": "https://155api.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 273,
+      "response_ms": 88,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -763,7 +763,7 @@
       "api": "https://jkunzyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 340,
+      "response_ms": 203,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -775,7 +775,7 @@
       "api": "https://dadiapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 897,
+      "response_ms": 1045,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -787,7 +787,7 @@
       "api": "https://xingba222.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 497,
+      "response_ms": 605,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -799,7 +799,7 @@
       "api": "https://xingba111.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 501,
+      "response_ms": 586,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -811,7 +811,7 @@
       "api": "https://thzy1.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1103,
+      "response_ms": 979,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -823,7 +823,7 @@
       "api": "https://beiyong.slapibf.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 251,
+      "response_ms": 342,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -835,7 +835,7 @@
       "api": "https://slapibf.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 319,
+      "response_ms": 677,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -847,7 +847,7 @@
       "api": "https://www.xrbsp.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 254,
+      "response_ms": 1116,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -859,7 +859,7 @@
       "api": "https://api.ddapi.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 253,
+      "response_ms": 234,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -871,7 +871,7 @@
       "api": "https://apiyutu.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 189,
+      "response_ms": 208,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -883,7 +883,7 @@
       "api": "http://fhapi9.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 489,
+      "response_ms": 579,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -895,7 +895,7 @@
       "api": "https://www.kxgav.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 245,
+      "response_ms": 1066,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -907,7 +907,7 @@
       "api": "https://www.jingpinx.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1036,
+      "response_ms": 917,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -919,7 +919,7 @@
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 254,
+      "response_ms": 309,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -931,7 +931,7 @@
       "api": "https://api.douapi.cc/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 322,
+      "response_ms": 236,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -943,7 +943,7 @@
       "api": "https://apilj.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 805,
+      "response_ms": 877,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -955,7 +955,7 @@
       "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 69,
+      "response_ms": 134,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -967,7 +967,7 @@
       "api": "https://www.gdlsp.com/api/json.php",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 219,
+      "response_ms": 1081,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -979,7 +979,7 @@
       "api": "https://shayuapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 922,
+      "response_ms": 978,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -991,7 +991,7 @@
       "api": "https://91md.me/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 143,
+      "response_ms": 243,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -1003,7 +1003,7 @@
       "api": "https://api.okzyw.net/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 228,
+      "response_ms": 276,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -1016,7 +1016,7 @@
       "api": "https://naixxzy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 1023,
+      "response_ms": 1273,
       "search_status": "搜索异常",
       "search_count": null,
       "message": "列表接口返回有效 JSON",
@@ -1029,7 +1029,7 @@
       "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8/at/json",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 210,
+      "response_ms": 277,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -1041,7 +1041,7 @@
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 780,
+      "response_ms": 848,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -1053,7 +1053,7 @@
       "api": "https://lbapi9.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 898,
+      "response_ms": 1213,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -1065,7 +1065,19 @@
       "api": "https://api.xiaojizy.live/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 249,
+      "response_ms": 762,
+      "search_status": "无搜索结果",
+      "search_count": 0,
+      "message": "列表接口返回有效 JSON"
+    },
+    {
+      "key": "lovedan.net",
+      "name": "🎬艾旦影视",
+      "detail": "https://lovedan.net",
+      "api": "https://lovedan.net/api.php/provide/vod",
+      "status": "reachable_json",
+      "http_status": 200,
+      "response_ms": 971,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -1077,7 +1089,7 @@
       "api": "https://hsckzy.xyz/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 229,
+      "response_ms": 142,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -1089,7 +1101,7 @@
       "api": "https://api.apibdzy.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 216,
+      "response_ms": 234,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
@@ -1101,22 +1113,10 @@
       "api": "https://hsckzy888.com/api.php/provide/vod",
       "status": "reachable_json",
       "http_status": 200,
-      "response_ms": 169,
+      "response_ms": 157,
       "search_status": "无搜索结果",
       "search_count": 0,
       "message": "列表接口返回有效 JSON"
-    },
-    {
-      "key": "lovedan.net",
-      "name": "🎬艾旦影视",
-      "detail": "https://lovedan.net",
-      "api": "https://lovedan.net/api.php/provide/vod",
-      "status": "http_error",
-      "http_status": 403,
-      "response_ms": null,
-      "search_status": "未验证",
-      "search_count": null,
-      "message": "HTTP 请求失败"
     },
     {
       "key": "api.souavzy.vip",
@@ -1409,7 +1409,7 @@
   ],
   "rolling_stats": {
     "iqiyizyapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1421,11 +1421,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "dbzy.tv": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -1436,10 +1436,10 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "mtzy.me": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1451,11 +1451,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "wolongzyw.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -1466,10 +1466,10 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "ikunzy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1481,10 +1481,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "dyttzyapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1496,10 +1496,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.maoyanzy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1511,10 +1511,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "cj.lzcaiji.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1526,10 +1526,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "360zy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1541,10 +1541,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "jszyapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1556,10 +1556,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.moduzy.net": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1571,10 +1571,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "ffzyapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1586,10 +1586,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "bfzy.tv": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1601,10 +1601,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "zuida.xyz": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1616,10 +1616,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "wujinzy.me": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1631,10 +1631,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "xinlangapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1646,11 +1646,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api.wwzy.tv": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -1661,10 +1661,10 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.subozy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1676,10 +1676,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "jinyingzy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1691,11 +1691,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "p2100.net": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -1706,10 +1706,10 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api.ukuapi88.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1721,10 +1721,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api.guangsuapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1736,10 +1736,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.hongniuzy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1751,10 +1751,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "caiji.moduapi.cc": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1766,10 +1766,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.ryzyw.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1781,10 +1781,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.haohuazy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1796,12 +1796,12 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "bdzy1.com": {
-      "successes": 16,
+      "successes": 17,
       "failures": 4,
-      "rate": 80.0,
+      "rate": 81.0,
       "trend": [
         "✅",
         "✅",
@@ -1811,25 +1811,25 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "lovedan.net": {
-      "successes": 17,
+      "successes": 18,
       "failures": 3,
-      "rate": 85.0,
+      "rate": 85.7,
       "trend": [
+        "✅",
+        "✅",
+        "✅",
+        "✅",
+        "✅",
         "❌",
-        "✅",
-        "✅",
-        "✅",
-        "✅",
-        "✅",
-        "❌"
+        "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "lzizy.net": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1841,10 +1841,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "zuidazy.co": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1856,10 +1856,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "wujinzy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1871,11 +1871,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "wwzy.tv": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -1886,10 +1886,10 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "1080zyk4.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1901,10 +1901,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.huyaapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1916,10 +1916,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "yayazy3.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1931,10 +1931,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "suonizy.net": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1946,10 +1946,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "kuaichezy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1961,10 +1961,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "shandianzy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1976,10 +1976,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "yhzy.cc": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -1991,10 +1991,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "91md.me": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2006,10 +2006,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "155zy2.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2021,10 +2021,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "apiyutu.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2036,10 +2036,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "fhapi9.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2051,10 +2051,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "apilsbzy1.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2066,12 +2066,12 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "xiaojizy.live": {
-      "successes": 18,
+      "successes": 19,
       "failures": 2,
-      "rate": 90.0,
+      "rate": 90.5,
       "trend": [
         "✅",
         "✅",
@@ -2081,25 +2081,25 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "hsckzy.xyz": {
-      "successes": 17,
+      "successes": 18,
       "failures": 3,
-      "rate": 85.0,
+      "rate": 85.7,
       "trend": [
-        "✅",
         "❌",
         "✅",
         "✅",
         "✅",
         "✅",
+        "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "apidanaizi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2111,10 +2111,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "jkunzyapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2126,12 +2126,12 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "lbapi9.com": {
-      "successes": 18,
+      "successes": 19,
       "failures": 2,
-      "rate": 90.0,
+      "rate": 90.5,
       "trend": [
         "✅",
         "✅",
@@ -2141,12 +2141,12 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "Naixxzy.com": {
-      "successes": 19,
+      "successes": 20,
       "failures": 1,
-      "rate": 95.0,
+      "rate": 95.2,
       "trend": [
         "✅",
         "✅",
@@ -2156,10 +2156,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "slapibf.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2171,10 +2171,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "apilj.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2186,10 +2186,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "shayuapi.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2201,10 +2201,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "doudouzy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2216,10 +2216,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "didizy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2231,12 +2231,12 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "heiliaozy.cc": {
-      "successes": 19,
+      "successes": 20,
       "failures": 1,
-      "rate": 95.0,
+      "rate": 95.2,
       "trend": [
         "✅",
         "✅",
@@ -2246,10 +2246,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "thzy8.me": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2261,10 +2261,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.jingpinx.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2276,10 +2276,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "ckzy.me": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2291,11 +2291,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "souavzyw.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2306,11 +2306,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.xxibaozyw.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2321,11 +2321,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "xiangjiaozyw.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2336,10 +2336,10 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.msnii.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2351,10 +2351,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.pgxdy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2366,10 +2366,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.kxgav.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2381,10 +2381,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "xingba111.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2396,10 +2396,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "semaozy1.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2411,10 +2411,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "aosikazy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2426,10 +2426,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "tyyszy.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2441,10 +2441,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "360zy.com (360zy.com)": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2456,10 +2456,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "jinyingzy.com (jinyingzy.com)": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2471,11 +2471,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "zy.sh0o.cn": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2486,11 +2486,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "zy.jinchancaiji.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2501,11 +2501,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "91jpzyw.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2516,11 +2516,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "lbapiby.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2531,11 +2531,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api.bwzym3u8.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2546,26 +2546,26 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api.souavzy.vip": {
       "successes": 14,
-      "failures": 6,
-      "rate": 70.0,
+      "failures": 7,
+      "rate": 66.7,
       "trend": [
+        "✅",
+        "✅",
+        "✅",
+        "✅",
+        "✅",
         "❌",
-        "✅",
-        "✅",
-        "✅",
-        "✅",
-        "✅",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www.yyzywcj.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2576,11 +2576,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "xzytv.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2591,11 +2591,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api.sexnguon.com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2606,11 +2606,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "siwazyw.tv": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2621,10 +2621,10 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "dadizy11.com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2636,10 +2636,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api_wujinapi_cc": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2651,10 +2651,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api_wujinapi_net": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2666,10 +2666,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api_niuniuzy_me": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2681,10 +2681,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api_1080zyku_com_2": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2696,10 +2696,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "jyzyapi_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2711,10 +2711,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "jyzyapi_com_2": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2726,10 +2726,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "sdzyapi_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2741,10 +2741,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "cj_ffzyapi_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2756,10 +2756,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "ikunzyapi_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2771,10 +2771,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "tyyszyapi_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2786,10 +2786,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "yonghu_ffzyapi8_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2801,10 +2801,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "subocj_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2816,10 +2816,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "ffzy5_tv": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2831,25 +2831,25 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "hsckzy888_com": {
-      "successes": 16,
+      "successes": 17,
       "failures": 4,
-      "rate": 80.0,
+      "rate": 81.0,
       "trend": [
-        "✅",
         "❌",
         "✅",
         "✅",
         "✅",
         "✅",
+        "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "yhzy_cc": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2861,10 +2861,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "xingba111_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2876,10 +2876,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "slapibf_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2891,10 +2891,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www_xrbsp_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2906,12 +2906,12 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "hhzyapi_com": {
-      "successes": 19,
+      "successes": 20,
       "failures": 1,
-      "rate": 95.0,
+      "rate": 95.2,
       "trend": [
         "✅",
         "✅",
@@ -2921,10 +2921,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "www_gdlsp_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2936,11 +2936,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api_yparse_com": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -2951,12 +2951,12 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api_okzyw_net": {
-      "successes": 19,
+      "successes": 20,
       "failures": 1,
-      "rate": 95.0,
+      "rate": 95.2,
       "trend": [
         "✅",
         "✅",
@@ -2966,10 +2966,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "cdn_dzzyapi_com": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2981,10 +2981,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "api_wsyzy_net": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -2996,10 +2996,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "jyzyapi_com_jinyingm3u8": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -3011,10 +3011,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "jacloud": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -3026,10 +3026,10 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "huya": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -3041,11 +3041,11 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     },
     "zuise": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -3056,11 +3056,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "wuxian": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -3071,11 +3071,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "fczy": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -3086,11 +3086,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "zyku1080": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -3101,11 +3101,11 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "wolong": {
       "successes": 0,
-      "failures": 20,
+      "failures": 21,
       "rate": 0.0,
       "trend": [
         "❌",
@@ -3116,10 +3116,10 @@
         "❌",
         "❌"
       ],
-      "checks": 20
+      "checks": 21
     },
     "uku": {
-      "successes": 20,
+      "successes": 21,
       "failures": 0,
       "rate": 100.0,
       "trend": [
@@ -3131,7 +3131,7 @@
         "✅",
         "✅"
       ],
-      "checks": 20
+      "checks": 21
     }
   },
   "note": "成功率统计最近30天检测记录；搜索通过独立 wd 参数请求验证。接口连通及搜索均不代表详情、播放地址或实际播放可用。"
