@@ -79,6 +79,7 @@ jobs:
           }
 
       # Flutter 3.50.3 requires Android Gradle Plugin 9.1.1 or newer.
+      # PiP actions are delivered through a non-exported broadcast receiver so they do not resume MainActivity.
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
