@@ -128,3 +128,7 @@
 </div>
 
 [![Star History Chart](https://api.star-history.com/svg?repos=MoonTechLab/Selene&type=Date)](https://www.star-history.com/#MoonTechLab/Selene&Date)
+
+### v1.6.17
+
+- 优化播放异常恢复、自动换源判断及切源续播进度保留。
