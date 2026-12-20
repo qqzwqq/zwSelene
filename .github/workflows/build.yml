@@ -282,7 +282,7 @@ jobs:
           name: 我是挖洋镐的 ${{ steps.tag_version.outputs.version }}
           body: |
             ## 新增功能
-            - 新增 ArtPlayer 播放器（基于 HLS.js）及播放器选择。
+            - 移除不稳定的 ArtPlayer 播放器及播放器内核选择入口，统一使用 MediaKit 原生播放器。
             - Android 画中画支持播放、暂停、上一集和下一集。
             - 新增更新说明入口，支持查看正式版本历史更新记录。
             ## 功能优化
