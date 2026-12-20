@@ -282,11 +282,12 @@ jobs:
           name: 我是挖洋镐的 ${{ steps.tag_version.outputs.version }}
           body: |
             ## 新增功能
-            - 新增 ArtPlayer + HLS.js 播放器及播放器选择。
+            - 新增 ArtPlayer 播放器（基于 HLS.js）及播放器选择。
             - Android 画中画支持播放、暂停、上一集和下一集。
             - 新增更新说明入口，支持查看正式版本历史更新记录。
             ## 功能优化
             - 优化首页点击播放的加载速度。
+            - 优化更新说明排版，缩小分类标题字号。
             ## 问题修复
             - 修复点击画中画控制按钮时重新弹出播放界面的问题。
           files: release-files/*
