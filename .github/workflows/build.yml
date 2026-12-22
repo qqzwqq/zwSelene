@@ -51,6 +51,11 @@ jobs:
           SOURCE_REF="${{ inputs.source_ref || 'main' }}"
           echo "Using source branch: $SOURCE_REF"
           git clone --depth 1 --single-branch --branch "$SOURCE_REF" "https://x-access-token:${{ secrets.PULL_TOKEN }}@github.com/${{ secrets.REPO_URL }}.git" .
+          if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.ref }}" = "refs/heads/main" ]; then
+            git fetch --depth 1 origin 5f370d50a33e99dac3f8bf2e5555c9546d43d18c
+            git checkout --detach FETCH_HEAD
+          fi
+          git rev-parse HEAD
         shell: bash
 
       - name: Get version from pubspec.yaml
@@ -286,7 +291,8 @@ jobs:
             - Android 画中画支持播放、暂停、上一集和下一集。
             - 新增更新说明入口，支持查看正式版本历史更新记录。
             ## 功能优化
-            - 优化首页点击播放的加载速度。
+            - 优化首页点击播放的加载速度，移除人为等待并过滤无效播放线路。
+            - 优化 M3U8 请求复用、首轮线路测速及速度优先评分，缩短自动选源等待。
             - 优化更新说明排版，缩小分类标题字号。
             ## 问题修复
             - 修复点击画中画控制按钮时重新弹出播放界面的问题。
