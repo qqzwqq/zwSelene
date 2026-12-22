@@ -52,7 +52,7 @@ jobs:
           echo "Using source branch: $SOURCE_REF"
           git clone --depth 1 --single-branch --branch "$SOURCE_REF" "https://x-access-token:${{ secrets.PULL_TOKEN }}@github.com/${{ secrets.REPO_URL }}.git" .
           if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.ref }}" = "refs/heads/main" ]; then
-            git fetch --depth 1 origin 5f370d50a33e99dac3f8bf2e5555c9546d43d18c
+            git fetch --depth 1 origin bb2ce83fe114217ea170b06a44b4a8110edb073b
             git checkout --detach FETCH_HEAD
           fi
           git rev-parse HEAD
@@ -275,7 +275,8 @@ jobs:
           if [[ "$GITHUB_REF" == refs/tags/* ]]; then
             VERSION="${GITHUB_REF#refs/tags/}"
           else
-            VERSION="v${{ needs.build.outputs.version }}"
+            BUILD_VERSION="${{ needs.build.outputs.version }}"
+            VERSION="v${BUILD_VERSION%%+*}"
           fi
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           echo "Release version: $VERSION"
@@ -287,15 +288,15 @@ jobs:
           name: 我是挖洋镐的 ${{ steps.tag_version.outputs.version }}
           body: |
             ## 新增功能
-            - 完整移除 ArtPlayer 播放器、WebView 实现及遗留控制器代码，统一使用 MediaKit 原生播放器。
-            - Android 画中画支持播放、暂停、上一集和下一集。
-            - 新增更新说明入口，支持查看正式版本历史更新记录。
+            - 直播同名频道聚合，支持多线路选择及播放失败自动切换线路。
+            - 直播频道信息栏新增线路选择图标，显示当前线路。
+            - Android 画中画支持连续切换上一频道、下一频道。
             ## 功能优化
-            - 优化首页点击播放的加载速度，移除人为等待并过滤无效播放线路。
-            - 优化 M3U8 请求复用、首轮线路测速及速度优先评分，缩短自动选源等待。
-            - 优化更新说明排版，缩小分类标题字号。
+            - 直播加载动画与点播体验统一。
+            - 画中画控制按钮统一为左侧上一集或频道、中间播放暂停、右侧下一集或频道。
             ## 问题修复
-            - 修复点击画中画控制按钮时重新弹出播放界面的问题。
+            - 修复画中画切换频道后控制按钮失效的问题。
+            - 移除直播画面上持续显示的线路选择浮层。
           files: release-files/*
           overwrite_files: true
           draft: false
