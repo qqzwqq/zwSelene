@@ -51,10 +51,6 @@ jobs:
           SOURCE_REF="${{ inputs.source_ref || 'main' }}"
           echo "Using source branch: $SOURCE_REF"
           git clone --depth 1 --single-branch --branch "$SOURCE_REF" "https://x-access-token:${{ secrets.PULL_TOKEN }}@github.com/${{ secrets.REPO_URL }}.git" .
-          if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.ref }}" = "refs/heads/main" ]; then
-            git fetch --depth 1 origin bb2ce83fe114217ea170b06a44b4a8110edb073b
-            git checkout --detach FETCH_HEAD
-          fi
           git rev-parse HEAD
         shell: bash
 
